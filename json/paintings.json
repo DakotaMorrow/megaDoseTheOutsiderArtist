@@ -1,16 +1,32 @@
 [
   {
+    "number": 1,
     "paintingName": "Mona Lisa",
-    "filename": "monalisa.jpg",
+    "filename": "photo_001.jpg",
     "width": 24,
     "height": 36,
-    "price": 100
+    "price": 100,
+    "displayOrder": 1,
+    "galleryName": "Medium"
   },
   {
+    "number": 2,
     "paintingName": "Starry Night",
-    "filename": "starryNight.jpg",
+    "filename": "photo_002.jpg",
     "width": 26,
     "height": 40,
-    "price": 150
+    "price": 150,
+    "displayOrder": 1,
+    "galleryName": "Small"
+  },
+  {
+    "number": 3,
+    "paintingName": "Walkway",
+    "filename": "photo_003.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 300,
+    "displayOrder": 1,
+    "galleryName": "Large"
   }
 ]
