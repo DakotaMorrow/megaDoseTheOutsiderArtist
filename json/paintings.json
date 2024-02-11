@@ -1,0 +1,16 @@
+[
+  {
+    "paintingName": "Mona Lisa",
+    "filename": "monalisa.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 100
+  },
+  {
+    "paintingName": "Starry Night",
+    "filename": "starryNight.jpg",
+    "width": 26,
+    "height": 40,
+    "price": 150
+  }
+]

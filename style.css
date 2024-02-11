@@ -1,0 +1,183 @@
+body {
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --fontMedium: ITCAmericanTypewriterMedium;
+}
+
+@font-face {
+  font-family: "ITCAmericanTypewriterMedium";
+  src: url(fonts/ITCAmericanTypewriter/AmericanTypewriterStd-Med.otf)
+    format("opentype");
+}
+
+@font-face {
+  font-family: "ITCAmericanTypewriterLight";
+  src: url(fonts/ITCAmericanTypewriter/AmericanTypewriterStd-Light.otf)
+    format("opentype");
+}
+
+.landingPage {
+  width: 100%;
+  height: 100vh;
+  /* background-image: url("./working_img/BackgroundImg.jpg"); */
+  background-image: url("./working_img/photo_002.jpg");
+  background-size: cover;
+  background-position: center center;
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: center;
+}
+
+.navbar {
+  width: 100%;
+  height: 50px;
+  background-color: rgb(220, 59, 20);
+  position: fixed;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+}
+
+.navbarLogo {
+  font-size: 26px;
+  font-family: ITCAmericanTypewriterMedium;
+  color: white;
+  grid-column: 1;
+  justify-self: start;
+  margin-left: 20px;
+}
+
+.navbarMenu {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-content: end;
+  justify-content: end;
+  margin-right: 20px;
+  grid-column: 2;
+}
+
+.navbarMenuItem {
+  font-size: 26px;
+  font-family: ITCAmericanTypewriterMedium;
+  color: white;
+}
+
+.title {
+  width: 50%;
+  height: 50%;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: grid;
+  grid-template-rows: 20% 1fr;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+  font-family: ITCAmericanTypewriterMedium;
+  font-size: 35px;
+}
+
+.titleName {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  grid-column: 1/3;
+}
+
+.bio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  font-family: ITCAmericanTypewriterMedium;
+  grid-row: 2;
+  grid-column: 1;
+  font-size: 18px;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  font-family: ITCAmericanTypewriterMedium;
+  grid-row: 2;
+  grid-column: 2;
+  font-size: 18px;
+}
+
+.phone {
+  font-family: ITCAmericanTypewriterMedium;
+  font-size: 18px;
+}
+
+.email {
+  font-family: ITCAmericanTypewriterMedium;
+  font-size: 14px;
+}
+
+.gallery {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  align-items: center;
+  justify-items: center;
+}
+
+.galleryTitle {
+  height: 150px;
+  width: 100%;
+  height: 150px;
+  font-size: 40px;
+  font-family: ITCAmericanTypewriterMedium;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+}
+
+.galleryPaintings {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 50px;
+
+  /* gap: 20px; */
+}
+
+.painting {
+}
+
+.paintingImage {
+  width: 300px;
+  height: 300px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+  transition: transform 1s;
+}
+.paintingImage:hover {
+  transform: scale(1.1);
+}
+.paintingPrice {
+}
+
+.zoomedPaintingImage {
+}
+
+.zoomedPaintingTitle {
+}
+
+.zoomedPaintingDescription {
+}
