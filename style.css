@@ -23,7 +23,7 @@ body {
   width: 100%;
   height: 100vh;
   /* background-image: url("./working_img/BackgroundImg.jpg"); */
-  background-image: url("./working_img/photo_002.jpg");
+  background-image: url("./working_img/photo_008.jpg");
   background-size: cover;
   background-position: center center;
   display: grid;
@@ -57,10 +57,10 @@ body {
   width: 100%;
   display: flex;
   flex-direction: row;
-  gap: 10px;
+  gap: 15px;
   align-content: end;
   justify-content: end;
-  margin-right: 20px;
+  margin-right: 40px;
   grid-column: 2;
 }
 
@@ -95,7 +95,7 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  flex-direction: row;
+  flex-direction: column;
   font-family: ITCAmericanTypewriterMedium;
   grid-row: 2;
   grid-column: 1;
@@ -107,7 +107,7 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  flex-direction: row;
+  flex-direction: column;
   font-family: ITCAmericanTypewriterMedium;
   grid-row: 2;
   grid-column: 2;
@@ -157,6 +157,9 @@ body {
 }
 
 .painting {
+  display: grid;
+  grid-template-rows: 2;
+  grid-template-columns: 1;
 }
 
 .paintingImage {
@@ -167,9 +170,41 @@ body {
   background-position: center center;
   transition: transform 1s;
 }
+
 .paintingImage:hover {
   transform: scale(1.1);
 }
+
+.paintingInfo {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  font-family: ITCAmericanTypewriterMedium;
+}
+
+.paintingInfoName {
+  width: 100%;
+  height: 50px;
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr;
+  align-items: end;
+  justify-items: center;
+}
+
+.paintingInfoPrice {
+  width: 100%;
+  height: 50px;
+
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-items: center;
+  font-size: 24px;
+}
+
 .paintingPrice {
 }
 

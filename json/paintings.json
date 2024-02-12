@@ -17,12 +17,72 @@
     "height": 40,
     "price": 150,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Large"
   },
   {
     "number": 3,
     "paintingName": "Walkway",
     "filename": "photo_003.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 300,
+    "displayOrder": 1,
+    "galleryName": "Small"
+  },
+  {
+    "number": 4,
+    "paintingName": "Mona Lisa",
+    "filename": "photo_004.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 100,
+    "displayOrder": 1,
+    "galleryName": "Small"
+  },
+  {
+    "number": 5,
+    "paintingName": "Starry Night",
+    "filename": "photo_005.jpg",
+    "width": 26,
+    "height": 40,
+    "price": 150,
+    "displayOrder": 1,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 6,
+    "paintingName": "Walkway",
+    "filename": "photo_006.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 300,
+    "displayOrder": 1,
+    "galleryName": "Large"
+  },
+  {
+    "number": 7,
+    "paintingName": "Mona Lisa",
+    "filename": "photo_007.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 100,
+    "displayOrder": 1,
+    "galleryName": "Small"
+  },
+  {
+    "number": 8,
+    "paintingName": "Starry Night",
+    "filename": "photo_008.jpg",
+    "width": 26,
+    "height": 40,
+    "price": 150,
+    "displayOrder": 1,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 9,
+    "paintingName": "Walkway",
+    "filename": "photo_009.jpg",
     "width": 30,
     "height": 40,
     "price": 300,
