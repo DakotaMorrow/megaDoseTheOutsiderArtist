@@ -18,6 +18,10 @@ body {
   src: url(fonts/ITCAmericanTypewriter/AmericanTypewriterStd-Light.otf)
     format("opentype");
 }
+@font-face {
+  font-family: "HelveticaNeue";
+  src: url(fonts/HelveticaNeue/HelveticaNeueLTStd-It.otf) format("opentype");
+}
 
 .landingPage {
   width: 100%;
@@ -46,7 +50,7 @@ body {
 
 .navbarLogo {
   font-size: 26px;
-  font-family: ITCAmericanTypewriterMedium;
+  font-family: HelveticaNeue;
   color: white;
   grid-column: 1;
   justify-self: start;
@@ -66,62 +70,73 @@ body {
 
 .navbarMenuItem {
   font-size: 26px;
-  font-family: ITCAmericanTypewriterMedium;
+  font-family: HelveticaNeue;
   color: white;
 }
 
-.title {
+.infoPanelDesktop {
   width: 50%;
   height: 50%;
-  background-color: rgba(255, 255, 255, 0.8);
+  /* background-color: rgba(255, 255, 255, 0.8); */
+  background-color: white;
   display: grid;
   grid-template-rows: 20% 1fr;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   align-items: center;
   justify-items: center;
-  font-family: ITCAmericanTypewriterMedium;
-  font-size: 35px;
+  font-family: HelveticaNeue;
+  font-size: 20px;
+  text-align: center;
 }
 
-.titleName {
+.infoPanelDesktopTitle {
   display: flex;
   flex-direction: column;
   align-items: center;
-  grid-column: 1/3;
+  grid-column: 1;
 }
 
-.bio {
+.infoPanelDesktopContainer {
   display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 50%;
+  grid-row: 2;
+  gap: 20px;
+}
+.infoPanelDesktopBio {
+  display: flex;
+  flex-direction: column;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  flex-direction: column;
-  font-family: ITCAmericanTypewriterMedium;
+  font-family: HelveticaNeue;
   grid-row: 2;
   grid-column: 1;
-  font-size: 18px;
+
+  gap: 20px;
 }
 
-.contact {
+.infoPanelDesktopContact {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  font-family: ITCAmericanTypewriterMedium;
+  font-family: HelveticaNeue;
   grid-row: 2;
   grid-column: 2;
   font-size: 18px;
+  gap: 20px;
 }
 
-.phone {
-  font-family: ITCAmericanTypewriterMedium;
-  font-size: 18px;
+.infoPanelDesktopContactPhone {
+  font-family: HelveticaNeue;
 }
 
-.email {
-  font-family: ITCAmericanTypewriterMedium;
-  font-size: 14px;
+.infoPanelDesktopContactEmail {
+  font-family: HelveticaNeue;
 }
 
 .gallery {
@@ -139,7 +154,7 @@ body {
   width: 100%;
   height: 150px;
   font-size: 40px;
-  font-family: ITCAmericanTypewriterMedium;
+  font-family: HelveticaNeue;
   display: grid;
   align-items: center;
   justify-items: center;
@@ -152,8 +167,6 @@ body {
   align-content: center;
   justify-content: center;
   gap: 50px;
-
-  /* gap: 20px; */
 }
 
 .painting {
@@ -180,7 +193,7 @@ body {
   flex-direction: column;
   align-content: center;
   justify-content: center;
-  font-family: ITCAmericanTypewriterMedium;
+  font-family: HelveticaNeue;
 }
 
 .paintingInfoName {
@@ -196,7 +209,6 @@ body {
 .paintingInfoPrice {
   width: 100%;
   height: 50px;
-
   display: grid;
   grid-template-rows: 1fr;
   grid-template-columns: 1fr;
@@ -205,14 +217,40 @@ body {
   font-size: 24px;
 }
 
-.paintingPrice {
-}
+@media only screen and (max-width: 600px) {
+  .navbar {
+    grid-template-columns: 1fr;
+  }
 
-.zoomedPaintingImage {
-}
+  .navbarMenu {
+    display: none;
+  }
 
-.zoomedPaintingTitle {
-}
+  .navbarLogo {
+    justify-self: center;
+    margin-left: 0;
+  }
 
-.zoomedPaintingDescription {
+  .infoPanelDesktop {
+    min-width: 90vw;
+    height: 50vh;
+  }
+  .infoPanelMobileContact {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .infoPanelDesktopContainer {
+    flex-direction: column;
+  }
+
+  .infoPanelDesktopBio {
+    display: none;
+  }
+
+  .infoPanelDesktopTitle {
+    display: none;
+  }
 }
