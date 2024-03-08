@@ -1,5 +1,7 @@
 let elementGalleryPaintings = document.getElementById("galleryPaintings");
 let elementGalleries = document.getElementById("galleries");
+let elementHamburger = document.getElementById("hamburger");
+let hambugerClickCount = 0;
 
 window.onload = function () {
   startup();
@@ -7,6 +9,11 @@ window.onload = function () {
 
 async function startup() {
   displayGalleries();
+  elementHamburger.addEventListener("click", () => {
+    hambugerClickCount += 1;
+    hamburger.classList.toggle("is-active");
+    console.log("hamburger clicked");
+  });
 }
 
 function displayGalleries() {
@@ -42,6 +49,7 @@ function displayPaintingsByGallery(galleryName) {
       let paintings = JSON.parse(textString);
       let filteredGalleryPaintings = [];
       paintings.forEach((painting) => {
+        // console.log("Large " + painting.paintingName);
         if (painting.galleryName == galleryName)
           filteredGalleryPaintings.push(painting);
       });
@@ -61,7 +69,7 @@ function displayPaintingsByGallery(galleryName) {
         let filename = painting.filename;
         elementPaintingImage.style.backgroundImage = `url(working_img/${filename})`;
         elementPaintingInfoName.innerHTML = painting.paintingName;
-        elementPaintingInfoPrice.innerHTML = 75;
+        elementPaintingInfoPrice.innerHTML = `$ ${painting.price}`;
         elementPaintingInfo.appendChild(elementPaintingInfoName);
         elementPaintingInfo.appendChild(elementPaintingInfoPrice);
 
