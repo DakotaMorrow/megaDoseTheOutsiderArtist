@@ -5,7 +5,7 @@
     "filename": "photo_001.jpg",
     "width": 24,
     "height": 30,
-    "price": 160,
+    "price": 161,
     "displayOrder": 1,
     "galleryName": "Medium"
   },
@@ -15,7 +15,7 @@
     "filename": "photo_002.jpg",
     "width": 24,
     "height": 30,
-    "price": 160,
+    "price": 161,
     "displayOrder": 1,
     "galleryName": "Large"
   },
@@ -55,7 +55,7 @@
     "filename": "photo_006.jpg",
     "width": 24,
     "height": 38,
-    "price": 275,
+    "price": 224,
     "displayOrder": 1,
     "galleryName": "Large"
   },
@@ -65,7 +65,7 @@
     "filename": "photo_007.jpg",
     "width": 36,
     "height": 48,
-    "price": 313,
+    "price": 315,
     "displayOrder": 1,
     "galleryName": "Small"
   },
@@ -75,7 +75,7 @@
     "filename": "photo_008.jpg",
     "width": 36,
     "height": 48,
-    "price": 352,
+    "price": 315,
     "displayOrder": 1,
     "galleryName": "Medium"
   },
@@ -85,7 +85,7 @@
     "filename": "photo_009.jpg",
     "width": 30,
     "height": 40,
-    "price": 390,
+    "price": 238,
     "displayOrder": 1,
     "galleryName": "Large"
   },
@@ -95,9 +95,9 @@
     "filename": "photo_010.jpg",
     "width": 30,
     "height": 40,
-    "price": 430,
+    "price": 238,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Small"
   },
   {
     "number": 11,
@@ -105,9 +105,9 @@
     "filename": "photo_011.jpg",
     "width": 30,
     "height": 40,
-    "price": 467,
+    "price": 238,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Medium"
   },
   {
     "number": 12,
@@ -115,9 +115,9 @@
     "filename": "photo_012.jpg",
     "width": 22,
     "height": 28,
-    "price": 506,
+    "price": 140,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Large"
   },
   {
     "number": 13,
@@ -125,9 +125,9 @@
     "filename": "photo_013.jpg",
     "width": 24,
     "height": 48,
-    "price": 544,
+    "price": 224,
     "displayOrder": 1,
-    "galleryName": "Large"
+    "galleryName": "Small"
   },
   {
     "number": 14,
@@ -137,7 +137,7 @@
     "height": 48,
     "price": 315,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Medium"
   },
   {
     "number": 15,
@@ -147,7 +147,7 @@
     "height": 48,
     "price": 315,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Large"
   },
   {
     "number": 16,
@@ -157,7 +157,7 @@
     "height": 36,
     "price": 196,
     "displayOrder": 1,
-    "galleryName": "Large"
+    "galleryName": "Small"
   },
   {
     "number": 17,
@@ -167,7 +167,7 @@
     "height": 30,
     "price": 161,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Medium"
   },
   {
     "number": 18,
@@ -177,7 +177,7 @@
     "height": 40,
     "price": 238,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Large"
   },
   {
     "number": 19,
@@ -187,7 +187,7 @@
     "height": 36,
     "price": 196,
     "displayOrder": 1,
-    "galleryName": "Large"
+    "galleryName": "Small"
   },
   {
     "number": 20,
@@ -197,7 +197,7 @@
     "height": 36,
     "price": 196,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Medium"
   },
   {
     "number": 21,
@@ -207,7 +207,7 @@
     "height": 40,
     "price": 238,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Large"
   },
   {
     "number": 22,
@@ -217,7 +217,7 @@
     "height": 24,
     "price": 126,
     "displayOrder": 1,
-    "galleryName": "Large"
+    "galleryName": "Small"
   },
   {
     "number": 23,
@@ -227,7 +227,7 @@
     "height": 24,
     "price": 133,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Medium"
   },
   {
     "number": 24,
@@ -237,7 +237,7 @@
     "height": 30,
     "price": 161,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Large"
   },
   {
     "number": 25,
@@ -247,15 +247,15 @@
     "height": 40,
     "price": 238,
     "displayOrder": 1,
-    "galleryName": "Large"
+    "galleryName": "Small"
   },
   {
     "number": 26,
-    "paintingName": "Dakota",
+    "paintingName": null,
     "filename": "photo_026.jpg",
-    "width": 20,
-    "height": 20,
-    "price": 200,
+    "width": null,
+    "height": null,
+    "price": null,
     "displayOrder": 1,
     "galleryName": "Medium"
   },
@@ -267,7 +267,7 @@
     "height": 24,
     "price": 126,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Large"
   },
   {
     "number": 28,
@@ -277,7 +277,7 @@
     "height": 30,
     "price": 161,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Small"
   },
   {
     "number": 29,
@@ -287,7 +287,7 @@
     "height": 60,
     "price": 700,
     "displayOrder": 1,
-    "galleryName": "Large"
+    "galleryName": "Medium"
   },
   {
     "number": 30,
@@ -297,7 +297,7 @@
     "height": 60,
     "price": 700,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Large"
   },
   {
     "number": 31,
@@ -307,7 +307,7 @@
     "height": 20,
     "price": 70,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Small"
   },
   {
     "number": 32,
@@ -317,7 +317,7 @@
     "height": 48,
     "price": 315,
     "displayOrder": 1,
-    "galleryName": "Large"
+    "galleryName": "Medium"
   },
   {
     "number": 33,
@@ -327,7 +327,7 @@
     "height": 48,
     "price": 315,
     "displayOrder": 1,
-    "galleryName": "Small"
+    "galleryName": "Large"
   },
   {
     "number": 34,
@@ -337,7 +337,7 @@
     "height": 40,
     "price": 238,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": "Small"
   },
   {
     "number": 35,
@@ -346,16 +346,6 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 1,
-    "galleryName": "Large"
-  },
-  {
-    "number": 36,
-    "paintingName": "Guy",
-    "filename": "photo_036.jpg",
-    "width": 20,
-    "height": 20,
-    "price": 500,
     "displayOrder": 1,
     "galleryName": "Medium"
   }
