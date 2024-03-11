@@ -14,24 +14,45 @@
         <div class="hamburger-inner"></div>
       </div>
     </div>
+    <div id="hamburgerPanel" class="hamburgerPanel">
+      <div class="hamburgerPanelInfo">
+        <div class="hamburgerPanelInfoItem">Home</div>
+        <div class="hamburgerPanelInfoItem">Gallery</div>
+        <div class="hamburgerPanelInfoItem">Contact</div>
+      </div>
+    </div>
     <div class="navbar">
       <div class="navbarLogo">MegAdose The Outsider Artist</div>
       <div class="navbarMenu">
-        <div class="navbarMenuItem">Home</div>
-        <div class="navbarMenuItem">Galleries</div>
-        <div class="navbarMenuItem">Contact</div>
+        <div class="navbarMenuItem" onclick="window.location.href = '#home';">
+          Home
+        </div>
+        <div
+          class="navbarMenuItem"
+          onclick="window.location.href = '#galleries';"
+        >
+          Gallery
+        </div>
+        <div
+          class="navbarMenuItem"
+          onclick="window.location.href = '#contact';"
+        >
+          Contact
+        </div>
       </div>
     </div>
-    <div class="landingPage"></div>
+    <div id="home" class="landingPage"></div>
     <div id="galleries" class="galleries"></div>
-    <div class="infoPanelDesktop">
+    <div id="contact" class="infoPanelDesktop">
       <div class="infoPanelDesktopLine"></div>
       <div class="infoPanelDesktopContainer">
         <div class="infoPanelDesktopBio">Born: From: Doing Art Since:</div>
         <div class="infoPanelDesktopEmail">
           sales@MegadoseTheOutsiderArtist.com
         </div>
-        <div class="infoPanelDesktopPhone">000.000.0000</div>
+        <div class="infoPanelDesktopPhone">
+          <a href="tel:3109468410">321.458.5979</a>
+        </div>
 
         <div class="youtube"></div>
         <div class="infoPanelDesktopContact"></div>

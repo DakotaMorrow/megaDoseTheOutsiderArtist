@@ -60,6 +60,15 @@ body {
 .hamburger {
   position: fixed;
   display: none;
+  z-index: 101;
+}
+
+.hamburgerPanel {
+  width: 300px;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  position: fixed;
+  right: -300px;
   z-index: 100;
 }
 
@@ -73,6 +82,7 @@ body {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   justify-items: center;
+  z-index: 99;
 }
 
 .navbarLogo {
@@ -99,6 +109,10 @@ body {
   font-size: 18px;
   font-family: ZiptyDo;
   color: white;
+}
+
+.navbarMenuItem:hover {
+  cursor: pointer;
 }
 
 .infoPanelDesktop {
@@ -171,6 +185,11 @@ body {
   font-family: HelveticaNeue;
 }
 
+a[href^="tel"] {
+  color: inherit;
+  text-decoration: none;
+}
+
 .infoPanelDesktopContactEmail {
   font-family: HelveticaNeue;
 }
@@ -234,23 +253,36 @@ body {
 
 .paintingInfoName {
   width: 100%;
-  height: 50px;
+  height: 30px;
   display: grid;
   grid-template-rows: 1fr;
   grid-template-columns: 1fr;
-  align-items: end;
+  align-items: center;
   justify-items: center;
+  margin-top: 20px;
 }
 
 .paintingInfoPrice {
   width: 100%;
-  height: 50px;
+  height: 30px;
   display: grid;
   grid-template-rows: 1fr;
   grid-template-columns: 1fr;
   align-items: center;
   justify-items: center;
   font-size: 24px;
+  margin-top: 2px;
+}
+
+.paintingInfoSize {
+  width: 100%;
+  height: 30px;
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-items: center;
+  font-size: 16px;
 }
 
 @media only screen and (max-width: 600px) {
@@ -259,7 +291,33 @@ body {
     position: fixed;
     right: 0px;
     top: 0px;
-    z-index: 100;
+    z-index: 101;
+  }
+
+  .hamburgerPanel {
+    width: 100vw;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: fixed;
+    right: -100vw;
+  }
+
+  .hamburgerPanelInfo {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .hamburgerPanelInfoItem {
+    height: 50px;
+    font-size: 26px;
+    color: white;
+    font-family: ziptydo;
   }
 
   .navbar {
@@ -273,7 +331,7 @@ body {
   .navbarLogo {
     justify-self: center;
     margin-left: 0;
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .infoPanelDesktop {

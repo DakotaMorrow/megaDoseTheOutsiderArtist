@@ -1,6 +1,9 @@
+import { gsap } from "gsap";
+
 let elementGalleryPaintings = document.getElementById("galleryPaintings");
 let elementGalleries = document.getElementById("galleries");
 let elementHamburger = document.getElementById("hamburger");
+let elementHamburgerPanel = document.getElementById("hamburgerPanel");
 let hambugerClickCount = 0;
 
 window.onload = function () {
@@ -8,50 +11,109 @@ window.onload = function () {
 };
 
 async function startup() {
-  displayGalleries();
+  addHamburgerEventHandlers();
+  let useGalleries = false;
+  if (useGalleries) displayPaintingsWithGalleries();
+  if (!useGalleries) displayPaintingsSingleGallery();
   elementHamburger.addEventListener("click", () => {
     hambugerClickCount += 1;
     hamburger.classList.toggle("is-active");
-    console.log("hamburger clicked");
+    let panelVisible = hamburger.classList.contains("is-active");
+    let box = elementHamburgerPanel.getBoundingClientRect();
+    let width = box.width;
+    let durationSeconds = 0.25;
+
+    if (panelVisible) {
+      openHamburgerPanel();
+    }
+
+    if (!panelVisible) {
+      closeHamburgerPanel();
+    }
   });
 }
 
-function displayGalleries() {
+function addHamburgerEventHandlers() {
+  let menuItems = document.getElementsByClassName("hamburgerPanelInfoItem");
+  let menuItemsArray = [...menuItems];
+  menuItemsArray.forEach((menuItem) => {
+    menuItem.addEventListener("click", (event) => {
+      let value = event.target.innerHTML;
+      value = value.toLowerCase();
+      window.location.href = `#${value}`;
+      if (value == "home") window.location.href = `#home`;
+      if (value == "gallery") window.location.href = `#galleries`;
+      if (value == "contact") window.location.href = `#contact`;
+      closeHamburgerPanel();
+    });
+  });
+}
+
+export function closeHamburgerPanel() {
+  console.log("In Close");
+  let box = elementHamburgerPanel.getBoundingClientRect();
+  let width = box.width;
+  let durationSeconds = 0.25;
+  gsap.to(elementHamburgerPanel, {
+    right: -width,
+    duration: durationSeconds,
+  });
+  hamburger.classList.toggle("is-active");
+}
+
+function openHamburgerPanel() {
+  let durationSeconds = 0.25;
+  gsap.to(elementHamburgerPanel, { right: 0, duration: durationSeconds });
+}
+
+function displayPaintingsSingleGallery() {
+  createGallery("Paintings");
+  displayPaintingsByGallery("Paintings", false);
+}
+
+function displayPaintingsWithGalleries() {
   fetch(`./json/galleries.json`)
     .then((response) => response.text())
     .then((textString) => {
       let galleries = JSON.parse(textString);
       galleries.sort((a, b) => a.galleryOrder - b.galleryOrder);
       galleries.forEach((gallery) => {
-        let elementGallery = document.createElement("div");
-        elementGallery.classList.add("gallery");
-
-        let elementGalleryTitle = document.createElement("div");
-        elementGalleryTitle.classList.add("galleryTitle");
-        elementGalleryTitle.innerHTML = gallery.galleryName;
-
-        let elementGalleryPaintings = document.createElement("div");
-        elementGalleryPaintings.classList.add("galleryPaintings");
-        elementGalleryPaintings.id = gallery.galleryName;
-
-        elementGallery.appendChild(elementGalleryTitle);
-        elementGallery.appendChild(elementGalleryPaintings);
-        elementGalleries.appendChild(elementGallery);
-
-        displayPaintingsByGallery(gallery.galleryName);
+        createGallery(gallery.galleryName);
+        displayPaintingsByGallery(gallery.galleryName, true);
       });
     });
 }
-function displayPaintingsByGallery(galleryName) {
+
+function createGallery(galleryName) {
+  let elementGallery = document.createElement("div");
+  elementGallery.classList.add("gallery");
+
+  let elementGalleryTitle = document.createElement("div");
+  elementGalleryTitle.classList.add("galleryTitle");
+  elementGalleryTitle.innerHTML = galleryName;
+
+  let elementGalleryPaintings = document.createElement("div");
+  elementGalleryPaintings.classList.add("galleryPaintings");
+  elementGalleryPaintings.id = galleryName;
+
+  elementGallery.appendChild(elementGalleryTitle);
+  elementGallery.appendChild(elementGalleryPaintings);
+  elementGalleries.appendChild(elementGallery);
+}
+
+function displayPaintingsByGallery(galleryName, useGalleries) {
   fetch(`./json/paintings.json`)
     .then((response) => response.text())
     .then((textString) => {
       let paintings = JSON.parse(textString);
       let filteredGalleryPaintings = [];
       paintings.forEach((painting) => {
-        // console.log("Large " + painting.paintingName);
-        if (painting.galleryName == galleryName)
+        if (useGalleries === true) {
+          if (painting.galleryName == galleryName)
+            filteredGalleryPaintings.push(painting);
+        } else {
           filteredGalleryPaintings.push(painting);
+        }
       });
 
       let elementGallery = document.getElementById(galleryName);
@@ -60,17 +122,26 @@ function displayPaintingsByGallery(galleryName) {
         let elementPainting = document.createElement("div");
         let elementPaintingImage = document.createElement("div");
         let elementPaintingInfo = document.createElement("div");
+
         elementPaintingInfo.classList.add("paintingInfo");
+
         let elementPaintingInfoName = document.createElement("div");
         elementPaintingInfoName.classList.add("paintingInfoName");
+
         let elementPaintingInfoPrice = document.createElement("div");
         elementPaintingInfoPrice.classList.add("paintingInfoPrice");
+
+        let elementPaintingInfoSize = document.createElement("div");
+        elementPaintingInfoSize.classList.add("paintingInfoSize");
+
         elementPaintingImage.classList.add("paintingImage");
         let filename = painting.filename;
         elementPaintingImage.style.backgroundImage = `url(working_img/${filename})`;
         elementPaintingInfoName.innerHTML = painting.paintingName;
         elementPaintingInfoPrice.innerHTML = `$ ${painting.price}`;
+        elementPaintingInfoSize.innerHTML = `${painting.width} x ${painting.height}`;
         elementPaintingInfo.appendChild(elementPaintingInfoName);
+        elementPaintingInfo.appendChild(elementPaintingInfoSize);
         elementPaintingInfo.appendChild(elementPaintingInfoPrice);
 
         elementPainting.appendChild(elementPaintingImage);

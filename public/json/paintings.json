@@ -251,11 +251,11 @@
   },
   {
     "number": 26,
-    "paintingName": null,
+    "paintingName": "Dakota",
     "filename": "photo_026.jpg",
-    "width": null,
-    "height": null,
-    "price": null,
+    "width": 30,
+    "height": 40,
+    "price": 238,
     "displayOrder": 1,
     "galleryName": "Medium"
   },
