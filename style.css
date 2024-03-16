@@ -332,6 +332,7 @@ a[href^="tel"] {
     justify-self: center;
     margin-left: 0;
     font-size: 18px;
+    margin-top: 2px;
   }
 
   .infoPanelDesktop {

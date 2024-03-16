@@ -41,9 +41,16 @@ function addHamburgerEventHandlers() {
       let value = event.target.innerHTML;
       value = value.toLowerCase();
       window.location.href = `#${value}`;
-      if (value == "home") window.location.href = `#home`;
-      if (value == "gallery") window.location.href = `#galleries`;
-      if (value == "contact") window.location.href = `#contact`;
+      if (value == "home") {
+        window.location.href = `#home`;
+      }
+      if (value == "gallery") {
+        window.location.href = `#galleries`;
+        window.scrollBy(0, -40);
+      }
+      if (value == "contact") {
+        window.location.href = `#contact`;
+      }
       closeHamburgerPanel();
     });
   });
@@ -67,8 +74,8 @@ function openHamburgerPanel() {
 }
 
 function displayPaintingsSingleGallery() {
-  createGallery("Paintings");
-  displayPaintingsByGallery("Paintings", false);
+  createGallery("Gallery");
+  displayPaintingsByGallery("Gallery", false);
 }
 
 function displayPaintingsWithGalleries() {
