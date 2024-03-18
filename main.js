@@ -1,14 +1,36 @@
 import { gsap } from "gsap";
 
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
 let elementGalleryPaintings = document.getElementById("galleryPaintings");
 let elementGalleries = document.getElementById("galleries");
 let elementHamburger = document.getElementById("hamburger");
 let elementHamburgerPanel = document.getElementById("hamburgerPanel");
 let hambugerClickCount = 0;
+let elementModal = document.getElementById("modal");
+let elementModalContent = document.getElementById("modal-content");
+let elementModalClose = document.getElementById("modal-close");
 
 window.onload = function () {
+  elementModalClose.addEventListener("click", () => {
+    hideModal();
+  });
+  // displayModal("photo_020.jpg");
   startup();
+  gsap.to(".downArrow", { y: 20, duration: 1, repeat: -1, yoyo: true });
 };
+
+function displayModal(backgroundImage) {
+  let backgroundImageUrl = `url(/working_img/${backgroundImage})`;
+  elementModalContent.style.backgroundImage = backgroundImageUrl;
+  elementModal.style.display = "block";
+}
+
+function hideModal() {
+  elementModal.style.display = "none";
+}
 
 async function startup() {
   addHamburgerEventHandlers();
@@ -144,6 +166,9 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
         elementPaintingImage.classList.add("paintingImage");
         let filename = painting.filename;
         elementPaintingImage.style.backgroundImage = `url(working_img/${filename})`;
+        elementPaintingImage.addEventListener("click", (event) => {
+          displayModal(filename);
+        });
         elementPaintingInfoName.innerHTML = painting.paintingName;
         elementPaintingInfoPrice.innerHTML = `$ ${painting.price}`;
         elementPaintingInfoSize.innerHTML = `${painting.width} x ${painting.height}`;
@@ -156,6 +181,33 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
         elementGallery.appendChild(elementPainting);
       });
     });
+}
+
+function insertPaintings(paintings) {
+  for (let index = 0; index < paintings.length; index = index + 1) {
+    let painting = paintings[index];
+    let divPainting = document.createElement("div");
+    divPainting.classList.add("paintingImage");
+    let paddedNumber = String(paintings[index].number).padStart(3, "0");
+    let filename = "photo_" + paddedNumber;
+    let filenameUrl = `url(working_img/${filename}.jpg)`;
+    divPainting.style.backgroundImage = filenameUrl;
+    divPainting.addEventListener("click", () => {
+      displayModal(filenameUrl);
+    });
+    elementGalleryPaintings.appendChild(divPainting);
+  }
+}
+
+function insertAllPaintings() {
+  for (let index = 1; index < 36; index = index + 1) {
+    let div = document.createElement("div");
+    div.classList.add("paintingImage");
+    let paddedNumber = String(index).padStart(3, "0");
+    let filename = "photo_" + paddedNumber;
+    div.style.backgroundImage = `url(working_img/${filename}.jpg)`;
+    elementGalleryPaintings.appendChild(div);
+  }
 }
 
 function displayPaintings() {
@@ -176,27 +228,4 @@ async function readJsonFile(filename) {
       let javascriptObject = JSON.parse(textString);
       return javascriptObject;
     });
-}
-
-function insertPaintings(paintings) {
-  for (let index = 0; index < paintings.length; index = index + 1) {
-    let painting = paintings[index];
-    let div = document.createElement("div");
-    div.classList.add("paintingImage");
-    let paddedNumber = String(paintings[index].number).padStart(3, "0");
-    let filename = "photo_" + paddedNumber;
-    div.style.backgroundImage = `url(working_img/${filename}.jpg)`;
-    elementGalleryPaintings.appendChild(div);
-  }
-}
-
-function insertAllPaintings() {
-  for (let index = 1; index < 36; index = index + 1) {
-    let div = document.createElement("div");
-    div.classList.add("paintingImage");
-    let paddedNumber = String(index).padStart(3, "0");
-    let filename = "photo_" + paddedNumber;
-    div.style.backgroundImage = `url(working_img/${filename}.jpg)`;
-    elementGalleryPaintings.appendChild(div);
-  }
 }

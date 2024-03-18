@@ -6,9 +6,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./hamburgers.css" />
     <link rel="stylesheet" href="./style.css" />
+
+    <script defer src="fontawesome/js/brands.js"></script>
+    <script defer src="fontawesome/js/duotone.js"></script>
+    <script defer src="fontawesome/js/light.js"></script>
+    <script defer src="fontawesome/js/regular.js"></script>
+    <script defer src="fontawesome/js/sharp-regular.js"></script>
+    <script defer src="fontawesome/js/sharp-solid.js"></script>
+    <script defer src="fontawesome/js/solid.js"></script>
+    <script defer src="fontawesome/js/thin.js"></script>
+
+    <!-- Keep the FontAwesome file below. -->
+
+    <script defer src="./fontawesome/js/fontawesome.js"></script>
+
     <title>MegaDoseTheOutsiderArtist</title>
   </head>
   <body>
+    <div id="modal" class="modal">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-close" class="modal-close">
+          <i style="color: white" class="fa-sharp fa-regular">&#xf057;</i>
+        </div>
+      </div>
+    </div>
     <div id="hamburger" class="hamburger hamburger--collapse">
       <div class="hamburger-box">
         <div class="hamburger-inner"></div>
@@ -41,7 +62,10 @@
         </div>
       </div>
     </div>
-    <div id="home" class="landingPage"></div>
+
+    <div id="home" class="landingPage">
+      <div class="downArrow"><i class="chevron fa-regular">&#xf322;</i></div>
+    </div>
     <div id="galleries" class="galleries"></div>
     <div id="contact" class="infoPanelDesktop">
       <div class="infoPanelDesktopLine"></div>

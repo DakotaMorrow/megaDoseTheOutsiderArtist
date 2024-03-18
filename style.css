@@ -6,6 +6,7 @@ body {
 :root {
   --fontMedium: ITCAmericanTypewriterMedium;
   --themeColor: #ea612a;
+  --backgroundColor: #fff1eb;
   --zipty: ZiptyDo;
 }
 
@@ -43,6 +44,56 @@ body {
   font-family: "HelveticaNeue";
   src: url(fonts/HelveticaNeue/HelveticaNeueLTStd-Roman.otf) format("opentype");
 }
+
+/* Start of Modal CSS ----------------------------- */
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 120;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 1); /* Black with opacity */
+}
+
+/* Modal Content/Box */
+.modal-content {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%; /* Adjust as needed */
+  height: 80%;
+  background-image: url("/working_img/photo_007.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+/* The Close Button */
+.modal-close {
+  position: fixed;
+  margin-top: 20px;
+  margin-right: 20px;
+  right: 0;
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.modal-close:hover,
+.modal-close:focus {
+  color: red;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* End of Modal CSS ----------------------------- */
+
 .landingPage {
   width: 100%;
   height: 100vh;
@@ -55,6 +106,19 @@ body {
   grid-template-columns: 1fr;
   justify-items: center;
   align-items: center;
+}
+
+.downArrow {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  bottom: 40px;
+}
+
+.chevron {
+  color: white;
+  font-size: 60px;
+  background-color: rgba();
 }
 
 .hamburger {
@@ -118,7 +182,7 @@ body {
 .infoPanelDesktop {
   width: 100%;
   height: 100%;
-  background-color: #ffe6de;
+  background-color: var(--backgroundColor);
   display: grid;
   grid-template-rows: 100px 1fr;
   grid-template-columns: 20% 1fr 20%;
@@ -196,7 +260,7 @@ a[href^="tel"] {
 
 .gallery {
   width: 100%;
-  background-color: #ffe6de;
+  background-color: var(--backgroundColor);
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: 1fr;
@@ -271,7 +335,7 @@ a[href^="tel"] {
   align-items: center;
   justify-items: center;
   font-size: 24px;
-  margin-top: 2px;
+  margin-top: 4px;
 }
 
 .paintingInfoSize {
@@ -332,7 +396,7 @@ a[href^="tel"] {
     justify-self: center;
     margin-left: 0;
     font-size: 18px;
-    margin-top: 2px;
+    margin-top: 5px;
   }
 
   .infoPanelDesktop {
