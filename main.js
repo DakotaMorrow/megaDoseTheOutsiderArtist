@@ -1,8 +1,9 @@
 import { gsap } from "gsap";
 
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 
-gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 let elementGalleryPaintings = document.getElementById("galleryPaintings");
 let elementGalleries = document.getElementById("galleries");
@@ -12,15 +13,46 @@ let hambugerClickCount = 0;
 let elementModal = document.getElementById("modal");
 let elementModalContent = document.getElementById("modal-content");
 let elementModalClose = document.getElementById("modal-close");
+let elementDakota = document.getElementById("dakota");
+let elementContactDesktopPanelBioText = document.getElementById(
+  "contactDesktopPanelBioText"
+);
+let elementContactDesktopPanelBioImage = document.getElementById(
+  "contactDesktopPanelBioImage"
+);
 
-window.onload = function () {
+window.onload = async function () {
+  startup();
+  window.setTimeout(scrollBottomTrigger, 2000);
+
   elementModalClose.addEventListener("click", () => {
     hideModal();
   });
   // displayModal("photo_020.jpg");
-  startup();
+
   gsap.to(".downArrow", { y: 20, duration: 1, repeat: -1, yoyo: true });
 };
+
+// gsap.to(window, { duration: 2, scrollTo: "#dakota" });
+
+function scrollBottomTrigger() {
+  gsap.to(window, {
+    scrollTrigger: {
+      trigger: elementContactDesktopPanelBioImage,
+      start: "top bottom",
+      // markers: {
+      //   startColor: "blue",
+      //   endColor: "blue",
+      //   fontSize: "18px",
+      //   fontWeight: "bold",
+      //   indent: 20,
+      // },
+    },
+    scrollTo: "#dakota",
+    duration: 2,
+  });
+  // gsap.to(window, { duration: 2, scrollTo: "#dakota" });
+}
 
 function displayModal(backgroundImage) {
   let backgroundImageUrl = `url(/working_img/${backgroundImage})`;
@@ -228,4 +260,12 @@ async function readJsonFile(filename) {
       let javascriptObject = JSON.parse(textString);
       return javascriptObject;
     });
+}
+
+function scrollToElementBottom(elementId) {
+  const element = document.getElementById(elementId);
+  if (element) {
+    console.log(element);
+    element.scrollTop = element.scrollHeight;
+  }
 }
