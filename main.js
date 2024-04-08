@@ -7,6 +7,7 @@ gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 let elementGalleryPaintings = document.getElementById("galleryPaintings");
 let elementGalleries = document.getElementById("galleries");
+let elementGallery = document.getElementById("Gallery");
 let elementHamburger = document.getElementById("hamburger");
 let elementHamburgerPanel = document.getElementById("hamburgerPanel");
 let hambugerClickCount = 0;
@@ -17,52 +18,14 @@ let elementDakota = document.getElementById("dakota");
 let elementContactDesktopPanelBioText = document.getElementById(
   "contactDesktopPanelBioText"
 );
-let elementContactDesktopPanelBioImage = document.getElementById(
-  "contactDesktopPanelBioImage"
+let elementContactDesktopPanel = document.getElementById("contactDesktopPanel");
+let elementContactDesktopPanelInfo = document.getElementById(
+  "contactDesktopPanelInfo"
 );
 
 window.onload = async function () {
   startup();
-  window.setTimeout(scrollBottomTrigger, 2000);
-
-  elementModalClose.addEventListener("click", () => {
-    hideModal();
-  });
-  // displayModal("photo_020.jpg");
-
-  gsap.to(".downArrow", { y: 20, duration: 1, repeat: -1, yoyo: true });
 };
-
-// gsap.to(window, { duration: 2, scrollTo: "#dakota" });
-
-function scrollBottomTrigger() {
-  gsap.to(window, {
-    scrollTrigger: {
-      trigger: elementContactDesktopPanelBioImage,
-      start: "top bottom",
-      // markers: {
-      //   startColor: "blue",
-      //   endColor: "blue",
-      //   fontSize: "18px",
-      //   fontWeight: "bold",
-      //   indent: 20,
-      // },
-    },
-    scrollTo: "#dakota",
-    duration: 2,
-  });
-  // gsap.to(window, { duration: 2, scrollTo: "#dakota" });
-}
-
-function displayModal(backgroundImage) {
-  let backgroundImageUrl = `url(/working_img/${backgroundImage})`;
-  elementModalContent.style.backgroundImage = backgroundImageUrl;
-  elementModal.style.display = "block";
-}
-
-function hideModal() {
-  elementModal.style.display = "none";
-}
 
 async function startup() {
   addHamburgerEventHandlers();
@@ -85,6 +48,48 @@ async function startup() {
       closeHamburgerPanel();
     }
   });
+  elementModalClose.addEventListener("click", () => {
+    hideModal();
+  });
+  gsap.to(".downArrow", { y: 20, duration: 1, repeat: -1, yoyo: true });
+  window.setTimeout(scrollBottomTrigger, 2000);
+}
+
+function scrollBottomTrigger() {
+  if (getWidth() > 500) {
+    let timeline = gsap.timeline({
+      scrollTrigger: {
+        trigger: elementContactDesktopPanelBioText,
+        start: "top bottom",
+        // markers: {
+        //   startColor: "blue",
+        //   endColor: "blue",
+        //   fontSize: "18px",
+        //   fontWeight: "bold",
+        //   indent: 20,
+        // },
+      },
+      onEnter: message,
+    });
+    timeline.to(window, {
+      duration: 1,
+      scrollTo: { y: "#dakota", offsetY: 70 },
+    });
+  }
+}
+
+function message() {
+  console.log("In callback");
+}
+
+function hideModal() {
+  elementModal.style.display = "none";
+}
+
+function displayModal(backgroundImage) {
+  let backgroundImageUrl = `url(/working_img/${backgroundImage})`;
+  elementModalContent.style.backgroundImage = backgroundImageUrl;
+  elementModal.style.display = "block";
 }
 
 function addHamburgerEventHandlers() {
@@ -202,7 +207,13 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
           displayModal(filename);
         });
         elementPaintingInfoName.innerHTML = painting.paintingName;
-        elementPaintingInfoPrice.innerHTML = `$ ${painting.price}`;
+
+        if (painting.price == 0) {
+          elementPaintingInfoPrice.innerHTML = `Sold`;
+        } else {
+          elementPaintingInfoPrice.innerHTML = `$ ${painting.price}`;
+        }
+
         elementPaintingInfoSize.innerHTML = `${painting.width} x ${painting.height}`;
         elementPaintingInfo.appendChild(elementPaintingInfoName);
         elementPaintingInfo.appendChild(elementPaintingInfoSize);
@@ -268,4 +279,24 @@ function scrollToElementBottom(elementId) {
     console.log(element);
     element.scrollTop = element.scrollHeight;
   }
+}
+
+function getWidth() {
+  return Math.max(
+    document.body.scrollWidth,
+    document.documentElement.scrollWidth,
+    document.body.offsetWidth,
+    document.documentElement.offsetWidth,
+    document.documentElement.clientWidth
+  );
+}
+
+function getHeight() {
+  return Math.max(
+    document.body.scrollHeight,
+    document.documentElement.scrollHeight,
+    document.body.offsetHeight,
+    document.documentElement.offsetHeight,
+    document.documentElement.clientHeight
+  );
 }
