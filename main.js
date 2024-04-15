@@ -28,6 +28,7 @@ window.onload = async function () {
 };
 
 async function startup() {
+  addYoutubeLinks();
   addHamburgerEventHandlers();
   let useGalleries = false;
   if (useGalleries) displayPaintingsWithGalleries();
@@ -53,6 +54,19 @@ async function startup() {
   });
   gsap.to(".downArrow", { y: 20, duration: 1, repeat: -1, yoyo: true });
   window.setTimeout(scrollBottomTrigger, 2000);
+}
+
+function addYoutubeLinks() {
+  let elementYouTube = document.getElementById("youtube");
+  let elementYouTubeMega = document.getElementById("youtubeMega");
+  let link = `https://www.youtube.com/@MegadoseTheOutsiderArtist`;
+
+  elementYouTube.addEventListener("click", () => {
+    window.open(link, "_blank");
+  });
+  elementYouTubeMega.addEventListener("click", () => {
+    window.open(link, "_blank");
+  });
 }
 
 function scrollBottomTrigger() {
@@ -210,6 +224,7 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
 
         if (painting.price == 0) {
           elementPaintingInfoPrice.innerHTML = `Sold`;
+          elementPaintingInfoPrice.style.color = "red";
         } else {
           elementPaintingInfoPrice.innerHTML = `$ ${painting.price}`;
         }
