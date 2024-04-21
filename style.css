@@ -125,13 +125,13 @@ body {
 }
 
 .youtubeMega {
-  width: 50%;
+  width: 90%;
   height: 15px;
   justify-content: center;
   align-self: center;
-  margin-top: 20px;
-  /* display:grid;
-  place-items: center; */
+  margin-top: 40px;
+  display: grid;
+  place-items: center;
 }
 
 .chevron {
