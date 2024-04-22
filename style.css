@@ -319,6 +319,12 @@ body {
   justify-self: center;
 }
 
+.phone {
+  display: grid;
+  place-items: center;
+  margin-top: 2px;
+}
+
 .contactDesktopPanel {
   display: flex;
   flex-direction: column;
@@ -371,7 +377,7 @@ body {
   width: 400px;
   max-width: 90vw;
   align-items: center;
-  gap: 10px;
+  gap: 6px;
   /* background-color: coral; */
   /* height: 400px; */
 }
