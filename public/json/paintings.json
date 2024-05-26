@@ -1,113 +1,113 @@
 [
   {
     "number": 1,
-    "paintingName": "Messy Flower Garden 1",
+    "paintingName": "Tree",
     "filename": "photo_001.jpg",
     "width": 24,
-    "height": 30,
-    "price": 161,
+    "height": 48,
+    "price": 224,
     "displayOrder": 1,
-    "galleryName": "Medium"
+    "galleryName": null
   },
   {
     "number": 2,
-    "paintingName": "Cocktail Party 6",
+    "paintingName": "Woods",
     "filename": "photo_002.jpg",
-    "width": 24,
-    "height": 30,
-    "price": 161,
-    "displayOrder": 1,
-    "galleryName": "Large"
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 2,
+    "galleryName": null
   },
   {
     "number": 3,
-    "paintingName": "Cocktail Party 1",
+    "paintingName": "Cheer Leader",
     "filename": "photo_003.jpg",
-    "width": 24,
-    "height": 30,
+    "width": 30,
+    "height": 24,
     "price": 161,
-    "displayOrder": 1,
-    "galleryName": "Small"
+    "displayOrder": 3,
+    "galleryName": null
   },
   {
     "number": 4,
-    "paintingName": "Laughing At Anxiety",
+    "paintingName": "Yellow Girl",
     "filename": "photo_004.jpg",
-    "width": 24,
-    "height": 36,
-    "price": 196,
-    "displayOrder": 1,
-    "galleryName": "Small"
+    "width": 20,
+    "height": 20,
+    "price": 126,
+    "displayOrder": 4,
+    "galleryName": null
   },
   {
     "number": 5,
-    "paintingName": "A Body",
+    "paintingName": "The Critic",
     "filename": "photo_005.jpg",
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 1,
-    "galleryName": "Medium"
+    "displayOrder": 5,
+    "galleryName": null
   },
   {
     "number": 6,
-    "paintingName": "Why?",
+    "paintingName": "Red White Blue",
     "filename": "photo_006.jpg",
-    "width": 24,
-    "height": 38,
-    "price": 224,
-    "displayOrder": 1,
-    "galleryName": "Large"
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 6,
+    "galleryName": null
   },
   {
     "number": 7,
-    "paintingName": "Abstract Forest",
+    "paintingName": "IMG_20240526_103209353",
     "filename": "photo_007.jpg",
-    "width": 36,
-    "height": 48,
-    "price": 315,
-    "displayOrder": 1,
-    "galleryName": "Small"
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 7,
+    "galleryName": null
   },
   {
     "number": 8,
-    "paintingName": "The Main Cocktail Party",
+    "paintingName": "Rabbit (homage to watershipdown)",
     "filename": "photo_008.jpg",
-    "width": 36,
-    "height": 48,
-    "price": 315,
-    "displayOrder": 1,
-    "galleryName": "Medium"
+    "width": 40,
+    "height": 30,
+    "price": 238,
+    "displayOrder": 8,
+    "galleryName": null
   },
   {
     "number": 9,
-    "paintingName": "The Flower Girls",
+    "paintingName": "Girl Face",
     "filename": "photo_009.jpg",
-    "width": 30,
-    "height": 40,
-    "price": 238,
-    "displayOrder": 1,
-    "galleryName": "Large"
+    "width": 22,
+    "height": 28,
+    "price": 140,
+    "displayOrder": 9,
+    "galleryName": null
   },
   {
     "number": 10,
-    "paintingName": "Poor Yorick",
+    "paintingName": "Falling",
     "filename": "photo_010.jpg",
-    "width": 30,
-    "height": 40,
-    "price": 238,
-    "displayOrder": 1,
-    "galleryName": "Small"
+    "width": 48,
+    "height": 36,
+    "price": 315,
+    "displayOrder": 10,
+    "galleryName": null
   },
   {
     "number": 11,
-    "paintingName": "The Red River 3",
+    "paintingName": "Abstract Seven",
     "filename": "photo_011.jpg",
-    "width": 30,
-    "height": 40,
-    "price": 238,
-    "displayOrder": 1,
-    "galleryName": "Medium"
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 11,
+    "galleryName": null
   },
   {
     "number": 12,
@@ -116,7 +116,7 @@
     "width": 22,
     "height": 28,
     "price": 140,
-    "displayOrder": 1,
+    "displayOrder": 12,
     "galleryName": "Large"
   },
   {
@@ -126,7 +126,7 @@
     "width": 24,
     "height": 48,
     "price": 224,
-    "displayOrder": 1,
+    "displayOrder": 13,
     "galleryName": "Small"
   },
   {
@@ -136,7 +136,7 @@
     "width": 36,
     "height": 48,
     "price": 315,
-    "displayOrder": 1,
+    "displayOrder": 14,
     "galleryName": "Medium"
   },
   {
@@ -146,7 +146,7 @@
     "width": 36,
     "height": 48,
     "price": 315,
-    "displayOrder": 1,
+    "displayOrder": 15,
     "galleryName": "Large"
   },
   {
@@ -156,7 +156,7 @@
     "width": 24,
     "height": 36,
     "price": 196,
-    "displayOrder": 1,
+    "displayOrder": 16,
     "galleryName": "Small"
   },
   {
@@ -166,7 +166,7 @@
     "width": 24,
     "height": 30,
     "price": 161,
-    "displayOrder": 1,
+    "displayOrder": 17,
     "galleryName": "Medium"
   },
   {
@@ -176,7 +176,7 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 1,
+    "displayOrder": 18,
     "galleryName": "Large"
   },
   {
@@ -186,7 +186,7 @@
     "width": 24,
     "height": 36,
     "price": 196,
-    "displayOrder": 1,
+    "displayOrder": 19,
     "galleryName": "Small"
   },
   {
@@ -196,7 +196,7 @@
     "width": 24,
     "height": 36,
     "price": 196,
-    "displayOrder": 1,
+    "displayOrder": 20,
     "galleryName": "Medium"
   },
   {
@@ -206,7 +206,7 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 1,
+    "displayOrder": 21,
     "galleryName": "Large"
   },
   {
@@ -216,7 +216,7 @@
     "width": 18,
     "height": 24,
     "price": 126,
-    "displayOrder": 1,
+    "displayOrder": 22,
     "galleryName": "Small"
   },
   {
@@ -226,7 +226,7 @@
     "width": 20,
     "height": 24,
     "price": 133,
-    "displayOrder": 1,
+    "displayOrder": 23,
     "galleryName": "Medium"
   },
   {
@@ -236,7 +236,7 @@
     "width": 24,
     "height": 30,
     "price": 161,
-    "displayOrder": 1,
+    "displayOrder": 24,
     "galleryName": "Large"
   },
   {
@@ -246,7 +246,7 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 1,
+    "displayOrder": 25,
     "galleryName": "Small"
   },
   {
@@ -256,7 +256,7 @@
     "width": 24,
     "height": 30,
     "price": 0,
-    "displayOrder": 1,
+    "displayOrder": 26,
     "galleryName": "Medium"
   },
   {
@@ -266,7 +266,7 @@
     "width": 18,
     "height": 24,
     "price": 126,
-    "displayOrder": 1,
+    "displayOrder": 27,
     "galleryName": "Large"
   },
   {
@@ -276,7 +276,7 @@
     "width": 24,
     "height": 30,
     "price": 161,
-    "displayOrder": 1,
+    "displayOrder": 28,
     "galleryName": "Small"
   },
   {
@@ -286,7 +286,7 @@
     "width": 48,
     "height": 60,
     "price": 700,
-    "displayOrder": 1,
+    "displayOrder": 29,
     "galleryName": "Medium"
   },
   {
@@ -296,7 +296,7 @@
     "width": 48,
     "height": 60,
     "price": 700,
-    "displayOrder": 1,
+    "displayOrder": 30,
     "galleryName": "Large"
   },
   {
@@ -306,7 +306,7 @@
     "width": 10,
     "height": 20,
     "price": 70,
-    "displayOrder": 1,
+    "displayOrder": 31,
     "galleryName": "Small"
   },
   {
@@ -316,7 +316,7 @@
     "width": 36,
     "height": 48,
     "price": 315,
-    "displayOrder": 1,
+    "displayOrder": 32,
     "galleryName": "Medium"
   },
   {
@@ -326,7 +326,7 @@
     "width": 36,
     "height": 48,
     "price": 315,
-    "displayOrder": 1,
+    "displayOrder": 33,
     "galleryName": "Large"
   },
   {
@@ -336,7 +336,7 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 1,
+    "displayOrder": 34,
     "galleryName": "Small"
   },
   {
@@ -346,7 +346,127 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 1,
+    "displayOrder": 35,
     "galleryName": "Medium"
+  },
+  {
+    "number": 36,
+    "paintingName": "Messy Flower Garden 1",
+    "filename": "photo_036.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 36,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 37,
+    "paintingName": "Cocktail Party 6",
+    "filename": "photo_037.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 37,
+    "galleryName": "Large"
+  },
+  {
+    "number": 38,
+    "paintingName": "Cocktail Party 1",
+    "filename": "photo_038.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 38,
+    "galleryName": "Small"
+  },
+  {
+    "number": 39,
+    "paintingName": "Laughing At Anxiety",
+    "filename": "photo_039.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 39,
+    "galleryName": "Small"
+  },
+  {
+    "number": 40,
+    "paintingName": "A Body",
+    "filename": "photo_040.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 40,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 41,
+    "paintingName": "Why?",
+    "filename": "photo_041.jpg",
+    "width": 24,
+    "height": 38,
+    "price": 224,
+    "displayOrder": 41,
+    "galleryName": "Large"
+  },
+  {
+    "number": 42,
+    "paintingName": "Abstract Forest",
+    "filename": "photo_042.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 42,
+    "galleryName": "Small"
+  },
+  {
+    "number": 43,
+    "paintingName": "The Main Cocktail Party",
+    "filename": "photo_043.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 43,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 44,
+    "paintingName": "The Flower Girls",
+    "filename": "photo_044.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 44,
+    "galleryName": "Large"
+  },
+  {
+    "number": 45,
+    "paintingName": "Poor Yorick",
+    "filename": "photo_045.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 45,
+    "galleryName": "Small"
+  },
+  {
+    "number": 46,
+    "paintingName": "The Red River 3",
+    "filename": "photo_046.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 46,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 47,
+    "paintingName": "The Red River 2",
+    "filename": "photo_047.jpg",
+    "width": 48,
+    "height": 22,
+    "price": 224,
+    "displayOrder": 47,
+    "galleryName": null
   }
 ]
