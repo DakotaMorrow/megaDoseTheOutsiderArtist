@@ -186,6 +186,7 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
     .then((response) => response.text())
     .then((textString) => {
       let paintings = JSON.parse(textString);
+      paintings.sort((a, b) => a.displayOrder - b.displayOrder);
       let filteredGalleryPaintings = [];
       paintings.forEach((painting) => {
         if (useGalleries === true) {

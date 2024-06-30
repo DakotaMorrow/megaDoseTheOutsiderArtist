@@ -1,0 +1,472 @@
+[
+  {
+    "number": 1,
+    "paintingName": "Tree",
+    "filename": "photo_001.jpg",
+    "width": 24,
+    "height": 48,
+    "price": 224,
+    "displayOrder": 1,
+    "galleryName": null
+  },
+  {
+    "number": 2,
+    "paintingName": "Woods",
+    "filename": "photo_002.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 2,
+    "galleryName": null
+  },
+  {
+    "number": 3,
+    "paintingName": "Cheer Leader",
+    "filename": "photo_003.jpg",
+    "width": 30,
+    "height": 24,
+    "price": 161,
+    "displayOrder": 3,
+    "galleryName": null
+  },
+  {
+    "number": 4,
+    "paintingName": "Yellow Girl",
+    "filename": "photo_004.jpg",
+    "width": 20,
+    "height": 20,
+    "price": 126,
+    "displayOrder": 4,
+    "galleryName": null
+  },
+  {
+    "number": 5,
+    "paintingName": "The Critic",
+    "filename": "photo_005.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 5,
+    "galleryName": null
+  },
+  {
+    "number": 6,
+    "paintingName": "Red White Blue",
+    "filename": "photo_006.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 6,
+    "galleryName": null
+  },
+  {
+    "number": 7,
+    "paintingName": "IMG_20240526_103209353",
+    "filename": "photo_007.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 7,
+    "galleryName": null
+  },
+  {
+    "number": 8,
+    "paintingName": "Rabbit (homage to watershipdown)",
+    "filename": "photo_008.jpg",
+    "width": 40,
+    "height": 30,
+    "price": 238,
+    "displayOrder": 8,
+    "galleryName": null
+  },
+  {
+    "number": 9,
+    "paintingName": "Girl Face",
+    "filename": "photo_009.jpg",
+    "width": 22,
+    "height": 28,
+    "price": 140,
+    "displayOrder": 9,
+    "galleryName": null
+  },
+  {
+    "number": 10,
+    "paintingName": "Falling",
+    "filename": "photo_010.jpg",
+    "width": 48,
+    "height": 36,
+    "price": 315,
+    "displayOrder": 10,
+    "galleryName": null
+  },
+  {
+    "number": 11,
+    "paintingName": "Abstract Seven",
+    "filename": "photo_011.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 11,
+    "galleryName": null
+  },
+  {
+    "number": 12,
+    "paintingName": "Rain 1",
+    "filename": "photo_012.jpg",
+    "width": 22,
+    "height": 28,
+    "price": 140,
+    "displayOrder": 12,
+    "galleryName": "Large"
+  },
+  {
+    "number": 13,
+    "paintingName": "Rain 2",
+    "filename": "photo_013.jpg",
+    "width": 24,
+    "height": 48,
+    "price": 224,
+    "displayOrder": 13,
+    "galleryName": "Small"
+  },
+  {
+    "number": 14,
+    "paintingName": "The Model",
+    "filename": "photo_014.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 14,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 15,
+    "paintingName": "In the Field",
+    "filename": "photo_015.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 15,
+    "galleryName": "Large"
+  },
+  {
+    "number": 16,
+    "paintingName": "An Alien Warrior",
+    "filename": "photo_016.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 16,
+    "galleryName": "Small"
+  },
+  {
+    "number": 17,
+    "paintingName": "Ron Desantis's Florida",
+    "filename": "photo_017.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 17,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 18,
+    "paintingName": "In The Rain",
+    "filename": "photo_018.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 18,
+    "galleryName": "Large"
+  },
+  {
+    "number": 19,
+    "paintingName": "Rain Puddle{homage to Peter Doig}",
+    "filename": "photo_019.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 19,
+    "galleryName": "Small"
+  },
+  {
+    "number": 20,
+    "paintingName": "What's Up? 2",
+    "filename": "photo_020.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 20,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 21,
+    "paintingName": "The Band",
+    "filename": "photo_021.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 21,
+    "galleryName": "Large"
+  },
+  {
+    "number": 22,
+    "paintingName": "The Goddess",
+    "filename": "photo_022.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 126,
+    "displayOrder": 22,
+    "galleryName": "Small"
+  },
+  {
+    "number": 23,
+    "paintingName": "Medusa",
+    "filename": "photo_023.jpg",
+    "width": 20,
+    "height": 24,
+    "price": 133,
+    "displayOrder": 23,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 24,
+    "paintingName": "Fighting off Death {A self-portrait}",
+    "filename": "photo_024.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 24,
+    "galleryName": "Large"
+  },
+  {
+    "number": 25,
+    "paintingName": "Ace Flag",
+    "filename": "photo_025.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 25,
+    "galleryName": "Small"
+  },
+  {
+    "number": 26,
+    "paintingName": "Tree of Life",
+    "filename": "photo_026.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 0,
+    "displayOrder": 26,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 27,
+    "paintingName": "What's up? 1",
+    "filename": "photo_027.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 126,
+    "displayOrder": 27,
+    "galleryName": "Large"
+  },
+  {
+    "number": 28,
+    "paintingName": "Music",
+    "filename": "photo_028.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 28,
+    "galleryName": "Small"
+  },
+  {
+    "number": 29,
+    "paintingName": "Abstract 33",
+    "filename": "photo_029.jpg",
+    "width": 48,
+    "height": 60,
+    "price": 700,
+    "displayOrder": 29,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 30,
+    "paintingName": "Messy Flower Garden [large]",
+    "filename": "photo_030.jpg",
+    "width": 48,
+    "height": 60,
+    "price": 700,
+    "displayOrder": 30,
+    "galleryName": "Large"
+  },
+  {
+    "number": 31,
+    "paintingName": "The Winds",
+    "filename": "photo_031.jpg",
+    "width": 10,
+    "height": 20,
+    "price": 70,
+    "displayOrder": 31,
+    "galleryName": "Small"
+  },
+  {
+    "number": 32,
+    "paintingName": "Abstract 17",
+    "filename": "photo_032.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 32,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 33,
+    "paintingName": "Moon Girl",
+    "filename": "photo_033.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 33,
+    "galleryName": "Large"
+  },
+  {
+    "number": 34,
+    "paintingName": "The Nightime Surfer",
+    "filename": "photo_034.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 34,
+    "galleryName": "Small"
+  },
+  {
+    "number": 35,
+    "paintingName": "Broken Girl",
+    "filename": "photo_035.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 35,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 36,
+    "paintingName": "Messy Flower Garden 1",
+    "filename": "photo_036.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 36,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 37,
+    "paintingName": "Cocktail Party 6",
+    "filename": "photo_037.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 37,
+    "galleryName": "Large"
+  },
+  {
+    "number": 38,
+    "paintingName": "Cocktail Party 1",
+    "filename": "photo_038.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 38,
+    "galleryName": "Small"
+  },
+  {
+    "number": 39,
+    "paintingName": "Laughing At Anxiety",
+    "filename": "photo_039.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 39,
+    "galleryName": "Small"
+  },
+  {
+    "number": 40,
+    "paintingName": "A Body",
+    "filename": "photo_040.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 40,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 41,
+    "paintingName": "Why?",
+    "filename": "photo_041.jpg",
+    "width": 24,
+    "height": 38,
+    "price": 224,
+    "displayOrder": 41,
+    "galleryName": "Large"
+  },
+  {
+    "number": 42,
+    "paintingName": "Abstract Forest",
+    "filename": "photo_042.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 42,
+    "galleryName": "Small"
+  },
+  {
+    "number": 43,
+    "paintingName": "The Main Cocktail Party",
+    "filename": "photo_043.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 43,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 44,
+    "paintingName": "The Flower Girls",
+    "filename": "photo_044.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 44,
+    "galleryName": "Large"
+  },
+  {
+    "number": 45,
+    "paintingName": "Poor Yorick",
+    "filename": "photo_045.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 45,
+    "galleryName": "Small"
+  },
+  {
+    "number": 46,
+    "paintingName": "The Red River 3",
+    "filename": "photo_046.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 46,
+    "galleryName": "Medium"
+  },
+  {
+    "number": 47,
+    "paintingName": "The Red River 2",
+    "filename": "photo_047.jpg",
+    "width": 48,
+    "height": 22,
+    "price": 224,
+    "displayOrder": 47,
+    "galleryName": null
+  }
+]

@@ -6,8 +6,8 @@
     "width": 24,
     "height": 48,
     "price": 224,
-    "displayOrder": 1,
-    "galleryName": null
+    "displayOrder": 2,
+    "galleryName": "Medium"
   },
   {
     "number": 2,
@@ -16,8 +16,8 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 2,
-    "galleryName": null
+    "displayOrder": 3,
+    "galleryName": "Medium"
   },
   {
     "number": 3,
@@ -26,8 +26,8 @@
     "width": 30,
     "height": 24,
     "price": 161,
-    "displayOrder": 3,
-    "galleryName": null
+    "displayOrder": 4,
+    "galleryName": "Medium"
   },
   {
     "number": 4,
@@ -36,8 +36,8 @@
     "width": 20,
     "height": 20,
     "price": 126,
-    "displayOrder": 4,
-    "galleryName": null
+    "displayOrder": 5,
+    "galleryName": "Medium"
   },
   {
     "number": 5,
@@ -46,8 +46,8 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 5,
-    "galleryName": null
+    "displayOrder": 6,
+    "galleryName": "Medium"
   },
   {
     "number": 6,
@@ -56,8 +56,8 @@
     "width": 36,
     "height": 48,
     "price": 315,
-    "displayOrder": 6,
-    "galleryName": null
+    "displayOrder": 7,
+    "galleryName": "Medium"
   },
   {
     "number": 7,
@@ -66,8 +66,8 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 7,
-    "galleryName": null
+    "displayOrder": 8,
+    "galleryName": "Medium"
   },
   {
     "number": 8,
@@ -76,8 +76,8 @@
     "width": 40,
     "height": 30,
     "price": 238,
-    "displayOrder": 8,
-    "galleryName": null
+    "displayOrder": 9,
+    "galleryName": "Medium"
   },
   {
     "number": 9,
@@ -86,8 +86,8 @@
     "width": 22,
     "height": 28,
     "price": 140,
-    "displayOrder": 9,
-    "galleryName": null
+    "displayOrder": 10,
+    "galleryName": "Medium"
   },
   {
     "number": 10,
@@ -96,8 +96,8 @@
     "width": 48,
     "height": 36,
     "price": 315,
-    "displayOrder": 10,
-    "galleryName": null
+    "displayOrder": 11,
+    "galleryName": "Medium"
   },
   {
     "number": 11,
@@ -106,8 +106,8 @@
     "width": 24,
     "height": 30,
     "price": 161,
-    "displayOrder": 11,
-    "galleryName": null
+    "displayOrder": 56,
+    "galleryName": "Medium"
   },
   {
     "number": 12,
@@ -467,6 +467,116 @@
     "height": 22,
     "price": 224,
     "displayOrder": 47,
+    "galleryName": null
+  },
+  {
+    "number": 48,
+    "paintingName": "Flower",
+    "filename": "photo_048.jpg",
+    "width": 16,
+    "height": 20,
+    "price": 115,
+    "displayOrder": 48,
+    "galleryName": null
+  },
+  {
+    "number": 49,
+    "paintingName": "Blue Trees",
+    "filename": "photo_049.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 49,
+    "galleryName": null
+  },
+  {
+    "number": 50,
+    "paintingName": "By The Pond",
+    "filename": "photo_050.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 50,
+    "galleryName": null
+  },
+  {
+    "number": 51,
+    "paintingName": "Angry and lost",
+    "filename": "photo_051.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 51,
+    "galleryName": null
+  },
+  {
+    "number": 52,
+    "paintingName": "Love Yourself",
+    "filename": "photo_052.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 52,
+    "galleryName": null
+  },
+  {
+    "number": 53,
+    "paintingName": "Open Skies",
+    "filename": "photo_053.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 126,
+    "displayOrder": 53,
+    "galleryName": null
+  },
+  {
+    "number": 54,
+    "paintingName": "Dreaming",
+    "filename": "photo_054.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 126,
+    "displayOrder": 54,
+    "galleryName": null
+  },
+  {
+    "number": 55,
+    "paintingName": "Just Because You're Fractured Doeesn't Mean Your're Broken",
+    "filename": "photo_055.jpg",
+    "width": 48,
+    "height": 36,
+    "price": 315,
+    "displayOrder": 55,
+    "galleryName": null
+  },
+  {
+    "number": 56,
+    "paintingName": "No Meaning to Speak Of",
+    "filename": "photo_056.jpg",
+    "width": 48,
+    "height": 36,
+    "price": 315,
+    "displayOrder": 1,
+    "galleryName": null
+  },
+  {
+    "number": 57,
+    "paintingName": "Trees",
+    "filename": "photo_057.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 57,
+    "galleryName": null
+  },
+  {
+    "number": 58,
+    "paintingName": "I Am Also Part Of Nature",
+    "filename": "photo_058.jpg",
+    "width": 24,
+    "height": 46,
+    "price": 196,
+    "displayOrder": 58,
     "galleryName": null
   }
 ]

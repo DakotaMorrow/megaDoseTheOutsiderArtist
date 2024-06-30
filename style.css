@@ -99,7 +99,7 @@ body {
   width: 100%;
   height: 100vh;
   /* background-image: url("./working_img/BackgroundImg.jpg"); */
-  background-image: url("./working_img/photo_043.jpg");
+  background-image: url("/public/working_img/photo_043.jpg");
   background-size: cover;
   background-position: center center;
   display: grid;
