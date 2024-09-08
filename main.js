@@ -159,29 +159,36 @@ function displayPaintingsWithGalleries() {
       galleries.sort((a, b) => a.galleryOrder - b.galleryOrder);
       galleries.forEach((gallery) => {
         createGallery(gallery.galleryName);
+        console.log(gallery.galleryName);
         displayPaintingsByGallery(gallery.galleryName, true);
       });
     });
 }
 
 function createGallery(galleryName) {
-  let elementGallery = document.createElement("div");
-  elementGallery.classList.add("gallery");
+  if (galleryName != "WaterColors") {
+    let elementGallery = document.createElement("div");
+    elementGallery.classList.add("gallery");
 
-  let elementGalleryTitle = document.createElement("div");
-  elementGalleryTitle.classList.add("galleryTitle");
-  elementGalleryTitle.innerHTML = galleryName;
+    let elementGalleryTitle = document.createElement("div");
+    elementGalleryTitle.classList.add("galleryTitle");
+    elementGalleryTitle.innerHTML = galleryName;
 
-  let elementGalleryPaintings = document.createElement("div");
-  elementGalleryPaintings.classList.add("galleryPaintings");
-  elementGalleryPaintings.id = galleryName;
+    let elementGalleryPaintings = document.createElement("div");
+    elementGalleryPaintings.classList.add("galleryPaintings");
+    elementGalleryPaintings.id = galleryName;
 
-  elementGallery.appendChild(elementGalleryTitle);
-  elementGallery.appendChild(elementGalleryPaintings);
-  elementGalleries.appendChild(elementGallery);
+    elementGallery.appendChild(elementGalleryTitle);
+    elementGallery.appendChild(elementGalleryPaintings);
+    elementGalleries.appendChild(elementGallery);
+  } else {
+  }
 }
 
 function displayPaintingsByGallery(galleryName, useGalleries) {
+  console.log(
+    `Display by gallery ${galleryName} with useGalleries = ${useGalleries}`
+  );
   fetch(`./json/paintings.json`)
     .then((response) => response.text())
     .then((textString) => {
@@ -190,6 +197,7 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
       let filteredGalleryPaintings = [];
       paintings.forEach((painting) => {
         if (useGalleries === true) {
+          console.log(painting.galleryName, painting.paintingName, galleryName);
           if (painting.galleryName == galleryName)
             filteredGalleryPaintings.push(painting);
         } else {

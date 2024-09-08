@@ -1,17 +1,14 @@
 [
   {
     "number": 1,
-    "galleryName": "Small",
-    "galleryOrder": 3
+    "galleryName": "Paintings",
+    "galleryTitle": "Painting",
+    "galleryOrder": 1
   },
   {
     "number": 2,
-    "galleryName": "Medium",
+    "galleryName": "WaterColors",
+    "galleryTitle": "Water Colors",
     "galleryOrder": 2
-  },
-  {
-    "number": 3,
-    "galleryName": "Large",
-    "galleryOrder": 1
   }
 ]
