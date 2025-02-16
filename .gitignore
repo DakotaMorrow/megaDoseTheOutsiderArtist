@@ -28,5 +28,6 @@ dist-ssr
 *.svg
 *.otf
 *.png
+*.pdf
 fontawesome
 original_img/portrait.png

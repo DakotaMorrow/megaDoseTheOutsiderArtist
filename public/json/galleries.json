@@ -3,12 +3,14 @@
     "number": 1,
     "galleryName": "Paintings",
     "galleryTitle": "Painting",
-    "galleryOrder": 1
+    "galleryOrder": 1,
+    "class": "galleryPaintings"
   },
   {
     "number": 2,
     "galleryName": "WaterColors",
-    "galleryTitle": "Water Colors",
-    "galleryOrder": 2
+    "galleryTitle": "Water Color & Pastel",
+    "galleryOrder": 2,
+    "class": "waterColors"
   }
 ]

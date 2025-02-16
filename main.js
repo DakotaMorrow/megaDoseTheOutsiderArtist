@@ -29,24 +29,26 @@ window.onload = async function () {
 
 async function startup() {
   addYoutubeLinks();
-  addHamburgerEventHandlers();
-  let useGalleries = false;
+  addHamburgerMenuItemsEventHandlerss();
+  let useGalleries = true;
   if (useGalleries) displayPaintingsWithGalleries();
   if (!useGalleries) displayPaintingsSingleGallery();
+
   elementHamburger.addEventListener("click", () => {
-    hambugerClickCount += 1;
     hamburger.classList.toggle("is-active");
-    let panelVisible = hamburger.classList.contains("is-active");
-    let box = elementHamburgerPanel.getBoundingClientRect();
-    let width = box.width;
+    let hamburger_displayed = hamburger.classList.contains("is-active");
+    let panelBox = elementHamburgerPanel.getBoundingClientRect();
+    let width = panelBox.width;
     let durationSeconds = 0.25;
 
-    if (panelVisible) {
-      openHamburgerPanel();
+    console.log(hamburger_displayed);
+
+    if (!hamburger_displayed) {
+      closeHamburgerPanel();
     }
 
-    if (!panelVisible) {
-      closeHamburgerPanel();
+    if (hamburger_displayed) {
+      openHamburgerPanel();
     }
   });
   elementModalClose.addEventListener("click", () => {
@@ -54,6 +56,46 @@ async function startup() {
   });
   gsap.to(".downArrow", { y: 20, duration: 1, repeat: -1, yoyo: true });
   window.setTimeout(scrollBottomTrigger, 2000);
+}
+
+function addHamburgerMenuItemsEventHandlerss() {
+  let menuItems = document.getElementsByClassName("hamburgerPanelInfoItem");
+  let menuItemsArray = [...menuItems];
+  menuItemsArray.forEach((menuItem) => {
+    menuItem.addEventListener("click", (event) => {
+      let value = event.target.innerHTML;
+      value = value.toLowerCase();
+      window.location.href = `#${value}`;
+      if (value == "home") {
+        window.location.href = `#home`;
+      }
+      if (value == "gallery") {
+        window.location.href = `#galleries`;
+        window.scrollBy(0, -40);
+      }
+      if (value == "contact") {
+        window.location.href = `#contact`;
+      }
+      closeHamburgerPanel();
+    });
+  });
+}
+
+export function closeHamburgerPanel() {
+  console.log("In Close");
+  // hamburger.classList.toggle("is-active");
+  let box = elementHamburgerPanel.getBoundingClientRect();
+  let width = box.width;
+  let durationSeconds = 0.25;
+  gsap.to(elementHamburgerPanel, {
+    right: -width,
+    duration: durationSeconds,
+  });
+}
+
+function openHamburgerPanel() {
+  let durationSeconds = 0.25;
+  gsap.to(elementHamburgerPanel, { right: 0, duration: durationSeconds });
 }
 
 function addYoutubeLinks() {
@@ -106,46 +148,6 @@ function displayModal(backgroundImage) {
   elementModal.style.display = "block";
 }
 
-function addHamburgerEventHandlers() {
-  let menuItems = document.getElementsByClassName("hamburgerPanelInfoItem");
-  let menuItemsArray = [...menuItems];
-  menuItemsArray.forEach((menuItem) => {
-    menuItem.addEventListener("click", (event) => {
-      let value = event.target.innerHTML;
-      value = value.toLowerCase();
-      window.location.href = `#${value}`;
-      if (value == "home") {
-        window.location.href = `#home`;
-      }
-      if (value == "gallery") {
-        window.location.href = `#galleries`;
-        window.scrollBy(0, -40);
-      }
-      if (value == "contact") {
-        window.location.href = `#contact`;
-      }
-      closeHamburgerPanel();
-    });
-  });
-}
-
-export function closeHamburgerPanel() {
-  console.log("In Close");
-  let box = elementHamburgerPanel.getBoundingClientRect();
-  let width = box.width;
-  let durationSeconds = 0.25;
-  gsap.to(elementHamburgerPanel, {
-    right: -width,
-    duration: durationSeconds,
-  });
-  hamburger.classList.toggle("is-active");
-}
-
-function openHamburgerPanel() {
-  let durationSeconds = 0.25;
-  gsap.to(elementHamburgerPanel, { right: 0, duration: durationSeconds });
-}
-
 function displayPaintingsSingleGallery() {
   createGallery("Gallery");
   displayPaintingsByGallery("Gallery", false);
@@ -158,37 +160,36 @@ function displayPaintingsWithGalleries() {
       let galleries = JSON.parse(textString);
       galleries.sort((a, b) => a.galleryOrder - b.galleryOrder);
       galleries.forEach((gallery) => {
-        createGallery(gallery.galleryName);
-        console.log(gallery.galleryName);
-        displayPaintingsByGallery(gallery.galleryName, true);
+        if (
+          gallery.galleryName == "Paintings" ||
+          gallery.galleryName == "WaterColors"
+        ) {
+          createGallery(gallery);
+          displayPaintingsByGallery(gallery.galleryName, true);
+        }
       });
     });
 }
 
-function createGallery(galleryName) {
-  if (galleryName != "WaterColors") {
-    let elementGallery = document.createElement("div");
-    elementGallery.classList.add("gallery");
+function createGallery(gallery) {
+  console.log(gallery);
+  let elementGallery = document.createElement("div");
+  elementGallery.classList.add("gallery");
 
-    let elementGalleryTitle = document.createElement("div");
-    elementGalleryTitle.classList.add("galleryTitle");
-    elementGalleryTitle.innerHTML = galleryName;
+  let elementGalleryTitle = document.createElement("div");
+  elementGalleryTitle.classList.add("galleryTitle");
+  elementGalleryTitle.innerHTML = gallery.galleryTitle;
 
-    let elementGalleryPaintings = document.createElement("div");
-    elementGalleryPaintings.classList.add("galleryPaintings");
-    elementGalleryPaintings.id = galleryName;
+  let elementGalleryPaintings = document.createElement("div");
+  elementGalleryPaintings.classList.add(gallery.class);
+  elementGalleryPaintings.id = gallery.galleryName;
 
-    elementGallery.appendChild(elementGalleryTitle);
-    elementGallery.appendChild(elementGalleryPaintings);
-    elementGalleries.appendChild(elementGallery);
-  } else {
-  }
+  elementGallery.appendChild(elementGalleryTitle);
+  elementGallery.appendChild(elementGalleryPaintings);
+  elementGalleries.appendChild(elementGallery);
 }
 
 function displayPaintingsByGallery(galleryName, useGalleries) {
-  console.log(
-    `Display by gallery ${galleryName} with useGalleries = ${useGalleries}`
-  );
   fetch(`./json/paintings.json`)
     .then((response) => response.text())
     .then((textString) => {
@@ -197,7 +198,6 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
       let filteredGalleryPaintings = [];
       paintings.forEach((painting) => {
         if (useGalleries === true) {
-          console.log(painting.galleryName, painting.paintingName, galleryName);
           if (painting.galleryName == galleryName)
             filteredGalleryPaintings.push(painting);
         } else {
@@ -238,7 +238,20 @@ function displayPaintingsByGallery(galleryName, useGalleries) {
           elementPaintingInfoPrice.innerHTML = `$ ${painting.price}`;
         }
 
-        elementPaintingInfoSize.innerHTML = `${painting.width} x ${painting.height}`;
+        let paintingDimensions = `${painting.width} x ${painting.height}`;
+
+        if (
+          painting.width == 0 ||
+          painting.height == 0 ||
+          painting.width == undefined ||
+          painting.height == undefined ||
+          painting.width == null ||
+          painting.height == null
+        ) {
+          paintingDimensions = "-";
+        }
+
+        elementPaintingInfoSize.innerHTML = paintingDimensions;
         elementPaintingInfo.appendChild(elementPaintingInfoName);
         elementPaintingInfo.appendChild(elementPaintingInfoSize);
         elementPaintingInfo.appendChild(elementPaintingInfoPrice);

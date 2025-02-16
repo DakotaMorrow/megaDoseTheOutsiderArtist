@@ -1,0 +1,92 @@
+@media only screen and (max-width: 600px) {
+  .hamburger {
+    display: block;
+    position: fixed;
+    right: 0px;
+    top: 0px;
+    z-index: 101;
+  }
+
+  .hamburgerPanel {
+    width: 100vw;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: fixed;
+    right: -100vw;
+  }
+
+  .hamburgerPanelInfo {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .hamburgerPanelInfoItem {
+    height: 50px;
+    font-size: 26px;
+    color: white;
+    font-family: ziptydo;
+  }
+
+  .navbar {
+    grid-template-columns: 1fr;
+  }
+
+  .navbarMenu {
+    display: none;
+  }
+
+  .navbarLogo {
+    justify-self: center;
+    margin-left: 0;
+    font-size: 18px;
+    margin-top: 5px;
+  }
+
+  .infoPanelDesktop {
+    min-width: 90vw;
+    height: 50vh;
+    grid-template-columns: 0% 1fr 0;
+  }
+
+  .infoPanelMobileContact {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .infoPanelDesktopContainer {
+    flex-direction: column;
+  }
+
+  .infoPanelDesktopBio {
+  }
+
+  .infoPanelDesktopTitle {
+    display: none;
+  }
+
+  .downArrow {
+    display: none;
+  }
+
+  .modal-content {
+    width: 100%;
+    height: 100%;
+  }
+
+  .modal-close {
+    margin-top: 10px;
+    margin-right: 10px;
+  }
+
+  .contactDesktop {
+    grid-template-columns: 0% 1fr 0%;
+  }
+}

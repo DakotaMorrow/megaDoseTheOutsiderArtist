@@ -6,7 +6,7 @@
     "width": 24,
     "height": 48,
     "price": 224,
-    "displayOrder": 2,
+    "displayOrder": 77,
     "galleryName": "Paintings"
   },
   {
@@ -16,7 +16,7 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 3,
+    "displayOrder": 88,
     "galleryName": "Paintings"
   },
   {
@@ -26,7 +26,7 @@
     "width": 30,
     "height": 24,
     "price": 161,
-    "displayOrder": 4,
+    "displayOrder": 7,
     "galleryName": "Paintings"
   },
   {
@@ -36,7 +36,7 @@
     "width": 20,
     "height": 20,
     "price": 126,
-    "displayOrder": 5,
+    "displayOrder": 76,
     "galleryName": "Paintings"
   },
   {
@@ -46,7 +46,7 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 6,
+    "displayOrder": 89,
     "galleryName": "Paintings"
   },
   {
@@ -56,7 +56,7 @@
     "width": 36,
     "height": 48,
     "price": 315,
-    "displayOrder": 7,
+    "displayOrder": 8,
     "galleryName": "Paintings"
   },
   {
@@ -66,7 +66,7 @@
     "width": 30,
     "height": 40,
     "price": 238,
-    "displayOrder": 8,
+    "displayOrder": 88,
     "galleryName": "Paintings"
   },
   {
@@ -161,11 +161,11 @@
   },
   {
     "number": 17,
-    "paintingName": "Ron Desantis's Florida",
-    "filename": "photo_017.jpg",
-    "width": 24,
-    "height": 30,
-    "price": 161,
+    "paintingName": "In The Cave",
+    "filename": "photo_077.jpg",
+    "width": 20,
+    "height": 20,
+    "price": 126,
     "displayOrder": 17,
     "galleryName": "Paintings"
   },
@@ -355,7 +355,7 @@
     "filename": "photo_036.jpg",
     "width": 24,
     "height": 30,
-    "price": 161,
+    "price": 0,
     "displayOrder": 36,
     "galleryName": "Paintings"
   },
@@ -556,7 +556,7 @@
     "width": 48,
     "height": 36,
     "price": 315,
-    "displayOrder": 1,
+    "displayOrder": 6,
     "galleryName": "Paintings"
   },
   {
@@ -581,22 +581,402 @@
   },
   {
     "number": 59,
-    "paintingName": "Trees",
-    "filename": "photo_057.jpg",
-    "width": 24,
-    "height": 30,
-    "price": 161,
-    "displayOrder": 57,
+    "paintingName": "#22",
+    "filename": "photo_059.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 90,
     "galleryName": "WaterColors"
   },
   {
     "number": 60,
-    "paintingName": "I Am Also Part Of Nature",
-    "filename": "photo_058.jpg",
-    "width": 24,
-    "height": 46,
-    "price": 196,
-    "displayOrder": 58,
+    "paintingName": "#23",
+    "filename": "photo_060.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 91,
     "galleryName": "WaterColors"
+  },
+  {
+    "number": 61,
+    "paintingName": "#1",
+    "filename": "photo_061.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 62,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 62,
+    "paintingName": "#2",
+    "filename": "photo_062.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 63,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 63,
+    "paintingName": "#3",
+    "filename": "photo_063.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 64,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 64,
+    "paintingName": "#4",
+    "filename": "photo_064.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 65,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 65,
+    "paintingName": "#5",
+    "filename": "photo_065.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 66,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 66,
+    "paintingName": "#6",
+    "filename": "photo_066.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 67,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 67,
+    "paintingName": "#7",
+    "filename": "photo_067.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 68,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 68,
+    "paintingName": "#8",
+    "filename": "photo_068.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 69,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 69,
+    "paintingName": "#9",
+    "filename": "photo_069.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 70,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 70,
+    "paintingName": "#10",
+    "filename": "photo_070.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 71,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 71,
+    "paintingName": "#11",
+    "filename": "photo_071.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 72,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 72,
+    "paintingName": "#12",
+    "filename": "photo_072.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 73,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 73,
+    "paintingName": "#13",
+    "filename": "photo_073.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 74,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 74,
+    "paintingName": "#14",
+    "filename": "photo_074.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 75,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 75,
+    "paintingName": "Medusa",
+    "filename": "photo_075.jpg",
+    "width": 48,
+    "height": 60,
+    "price": 1200,
+    "displayOrder": 2,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 76,
+    "paintingName": "Lost My Childhood Balloon",
+    "filename": "photo_076.jpg",
+    "width": 48,
+    "height": 60,
+    "price": 1200,
+    "displayOrder": 1,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 78,
+    "paintingName": "Desolation",
+    "filename": "photo_078.jpg",
+    "width": 16,
+    "height": 20,
+    "price": 115,
+    "displayOrder": 78,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 79,
+    "paintingName": "In The Weeds",
+    "filename": "photo_079.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 79,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 80,
+    "paintingName": "Mechanical Thoughts",
+    "filename": "photo_080.jpg",
+    "width": 10,
+    "height": 30,
+    "price": 75,
+    "displayOrder": 80,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 81,
+    "paintingName": "#15",
+    "filename": "photo_081.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 81,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 82,
+    "paintingName": "#16",
+    "filename": "photo_082.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 82,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 83,
+    "paintingName": "#17",
+    "filename": "photo_083.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 83,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 84,
+    "paintingName": "#18",
+    "filename": "photo_084.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 84,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 85,
+    "paintingName": "#19",
+    "filename": "photo_085.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 85,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 86,
+    "paintingName": "#20",
+    "filename": "photo_086.jpg",
+    "width": 9,
+    "height": 6,
+    "price": 10,
+    "displayOrder": 86,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 87,
+    "paintingName": "#21",
+    "filename": "photo_087.jpg",
+    "width": 9,
+    "height": 12,
+    "price": 10,
+    "displayOrder": 87,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 88,
+    "paintingName": "Deep Sad",
+    "filename": "photo_088.jpg",
+    "width": 36,
+    "height": 24,
+    "price": 196,
+    "displayOrder": 3,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 89,
+    "paintingName": "Soft Pastel 1",
+    "filename": "photo_089.jpg",
+    "width": 9,
+    "height": 12,
+    "price": 25,
+    "displayOrder": 59,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 90,
+    "paintingName": "Soft Pastel 2",
+    "filename": "photo_090.jpg",
+    "width": 9,
+    "height": 12,
+    "price": 25,
+    "displayOrder": 60,
+    "galleryName": "WaterColors"
+  },
+  {
+    "number": 91,
+    "paintingName": "Mirrored Trees In My Dreams",
+    "filename": "photo_091.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 4,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 92,
+    "paintingName": "Where Am I?",
+    "filename": "photo_092.jpg",
+    "width": 24,
+    "height": 48,
+    "price": 224,
+    "displayOrder": 5,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 93,
+    "paintingName": "Sunflowers",
+    "filename": "photo_093.jpg",
+    "width": null,
+    "height": null,
+    "price": 0,
+    "displayOrder": 92,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 94,
+    "paintingName": "The River Runs Red",
+    "filename": "photo_094.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 126,
+    "displayOrder": 93,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 95,
+    "paintingName": "Ballerina",
+    "filename": "photo_095.jpg",
+    "width": 11,
+    "height": 14,
+    "price": 30,
+    "displayOrder": 94,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 96,
+    "paintingName": "Soft Nature",
+    "filename": "photo_096.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 95,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 97,
+    "paintingName": "Be Gentle",
+    "filename": "photo_097.jpg",
+    "width": 10,
+    "height": 30,
+    "price": 80,
+    "displayOrder": 96,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 98,
+    "paintingName": "Fear Of The Aging Process",
+    "filename": "photo_098.jpg",
+    "width": 24,
+    "height": 48,
+    "price": 300,
+    "displayOrder": 97,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 99,
+    "paintingName": "Ending",
+    "filename": "photo_099.jpg",
+    "width": 14,
+    "height": 17,
+    "price": 35,
+    "displayOrder": 98,
+    "galleryName": "Paintings"
   }
 ]
