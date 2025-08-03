@@ -26,7 +26,7 @@
     "width": 30,
     "height": 24,
     "price": 161,
-    "displayOrder": 7,
+    "displayOrder": 116,
     "galleryName": "Paintings"
   },
   {
@@ -56,12 +56,12 @@
     "width": 36,
     "height": 48,
     "price": 315,
-    "displayOrder": 8,
+    "displayOrder": 117,
     "galleryName": "Paintings"
   },
   {
     "number": 7,
-    "paintingName": "IMG_20240526_103209353",
+    "paintingName": "Dreaming",
     "filename": "photo_007.jpg",
     "width": 30,
     "height": 40,
@@ -76,7 +76,7 @@
     "width": 40,
     "height": 30,
     "price": 238,
-    "displayOrder": 9,
+    "displayOrder": 119,
     "galleryName": "Paintings"
   },
   {
@@ -381,7 +381,7 @@
   },
   {
     "number": 39,
-    "paintingName": "Laughing At Anxiety",
+    "paintingName": "Hysterical",
     "filename": "photo_039.jpg",
     "width": 24,
     "height": 36,
@@ -475,7 +475,7 @@
     "filename": "photo_048.jpg",
     "width": 16,
     "height": 20,
-    "price": 115,
+    "price": 0,
     "displayOrder": 48,
     "galleryName": "Paintings"
   },
@@ -556,7 +556,7 @@
     "width": 48,
     "height": 36,
     "price": 315,
-    "displayOrder": 6,
+    "displayOrder": 115,
     "galleryName": "Paintings"
   },
   {
@@ -756,7 +756,7 @@
     "width": 48,
     "height": 60,
     "price": 1200,
-    "displayOrder": 1,
+    "displayOrder": 120,
     "galleryName": "Paintings"
   },
   {
@@ -896,7 +896,7 @@
     "width": 24,
     "height": 36,
     "price": 196,
-    "displayOrder": 4,
+    "displayOrder": 114,
     "galleryName": "Paintings"
   },
   {
@@ -906,7 +906,7 @@
     "width": 24,
     "height": 48,
     "price": 224,
-    "displayOrder": 5,
+    "displayOrder": 118,
     "galleryName": "Paintings"
   },
   {
@@ -975,8 +975,358 @@
     "filename": "photo_099.jpg",
     "width": 14,
     "height": 17,
-    "price": 35,
+    "price": 0,
     "displayOrder": 98,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 100,
+    "paintingName": "Smiley",
+    "filename": "photo_100.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 0,
+    "displayOrder": 100,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 101,
+    "paintingName": "White Tree",
+    "filename": "photo_101.jpg",
+    "width": 40,
+    "height": 30,
+    "price": 238,
+    "displayOrder": 101,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 102,
+    "paintingName": "Oil Painting Of Flowers",
+    "filename": "photo_102.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 126,
+    "displayOrder": 102,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 103,
+    "paintingName": "Weirdos",
+    "filename": "photo_103.jpg",
+    "width": 36,
+    "height": 48,
+    "price": 315,
+    "displayOrder": 103,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 104,
+    "paintingName": "I Walk Away",
+    "filename": "photo_104.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 238,
+    "displayOrder": 104,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 105,
+    "paintingName": "Weeds on paper",
+    "filename": "photo_105.jpg",
+    "width": 24,
+    "height": 18,
+    "price": 30,
+    "displayOrder": 105,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 106,
+    "paintingName": "Large Forest On Paper",
+    "filename": "photo_106.jpg",
+    "width": 89,
+    "height": 72,
+    "price": 650,
+    "displayOrder": 106,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 107,
+    "paintingName": "Portrait Of Artist's Hubby",
+    "filename": "photo_107.jpg",
+    "width": 24,
+    "height": 48,
+    "price": 300,
+    "displayOrder": 107,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 108,
+    "paintingName": "Smog",
+    "filename": "photo_108.jpg",
+    "width": 24,
+    "height": 24,
+    "price": 350,
+    "displayOrder": 108,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 109,
+    "paintingName": "Dying Tree",
+    "filename": "photo_109.jpg",
+    "width": 10,
+    "height": 90,
+    "price": 195,
+    "displayOrder": 109,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 110,
+    "paintingName": "Abstract #587 On Wood",
+    "filename": "photo_110.jpg",
+    "width": 8,
+    "height": 8,
+    "price": 45,
+    "displayOrder": 121,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 111,
+    "paintingName": "Northern Red River",
+    "filename": "photo_111.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 265,
+    "displayOrder": 111,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 112,
+    "paintingName": "Abstract Wax #1",
+    "filename": "photo_112.jpg",
+    "width": 6,
+    "height": 6,
+    "price": 30,
+    "displayOrder": 122,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 113,
+    "paintingName": "Abstract Wax #2",
+    "filename": "photo_113.jpg",
+    "width": 6,
+    "height": 6,
+    "price": 30,
+    "displayOrder": 123,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 114,
+    "paintingName": "Abstract Wax #3",
+    "filename": "photo_114.jpg",
+    "width": 6,
+    "height": 6,
+    "price": 30,
+    "displayOrder": 124,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 115,
+    "paintingName": "Abstract Wax #4",
+    "filename": "photo_115.jpg",
+    "width": 6,
+    "height": 6,
+    "price": 30,
+    "displayOrder": 125,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 116,
+    "paintingName": "Abstract Wax #5",
+    "filename": "photo_116.jpg",
+    "width": 6,
+    "height": 6,
+    "price": 30,
+    "displayOrder": 126,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 117,
+    "paintingName": "Abstract Wax #6",
+    "filename": "photo_117.jpg",
+    "width": 6,
+    "height": 6,
+    "price": 30,
+    "displayOrder": 127,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 118,
+    "paintingName": "Blue Pour #1",
+    "filename": "photo_118.jpg",
+    "width": 8,
+    "height": 8,
+    "price": 30,
+    "displayOrder": 128,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 119,
+    "paintingName": "Blue Pour #2",
+    "filename": "photo_119.jpg",
+    "width": 8,
+    "height": 8,
+    "price": 30,
+    "displayOrder": 129,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 120,
+    "paintingName": "Blue Pour #3",
+    "filename": "photo_120.jpg",
+    "width": 8,
+    "height": 8,
+    "price": 30,
+    "displayOrder": 130,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 121,
+    "paintingName": "Sky Pour",
+    "filename": "photo_121.jpg",
+    "width": 8,
+    "height": 8,
+    "price": 45,
+    "displayOrder": 131,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 122,
+    "paintingName": "GoodBye Toxicity",
+    "filename": "photo_122.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 110,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 123,
+    "paintingName": "Sunflower 18",
+    "filename": "photo_123.jpg",
+    "width": 18,
+    "height": 24,
+    "price": 126,
+    "displayOrder": 112,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 124,
+    "paintingName": "Abstract At The Lake",
+    "filename": "photo_124.jpg",
+    "width": 24,
+    "height": 36,
+    "price": 196,
+    "displayOrder": 113,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 125,
+    "paintingName": "Pour #27",
+    "filename": "photo_125.jpg",
+    "width": 11,
+    "height": 14,
+    "price": 60,
+    "displayOrder": 132,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 126,
+    "paintingName": "Pour #28",
+    "filename": "photo_126.jpg",
+    "width": 11,
+    "height": 14,
+    "price": 60,
+    "displayOrder": 133,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 127,
+    "paintingName": "Pour #29",
+    "filename": "photo_127.jpg",
+    "width": 11,
+    "height": 14,
+    "price": 60,
+    "displayOrder": 134,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 128,
+    "paintingName": "Cocktail Party 10",
+    "filename": "photo_128.jpg",
+    "width": 40,
+    "height": 10,
+    "price": 238,
+    "displayOrder": 4,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 129,
+    "paintingName": "Tree By Fence",
+    "filename": "photo_129.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 200,
+    "displayOrder": 5,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 130,
+    "paintingName": "Cocktail Party 9",
+    "filename": "photo_130.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 161,
+    "displayOrder": 6,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 131,
+    "paintingName": "The Pond",
+    "filename": "photo_131.jpg",
+    "width": 24,
+    "height": 30,
+    "price": 238,
+    "displayOrder": 7,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 132,
+    "paintingName": "Gustav Klimt In The Garden",
+    "filename": "photo_132.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 500,
+    "displayOrder": 1,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 133,
+    "paintingName": "Frustrated Aritist Painting A Self Portrait",
+    "filename": "photo_133.jpg",
+    "width": 30,
+    "height": 40,
+    "price": 300,
+    "displayOrder": 8,
+    "galleryName": "Paintings"
+  },
+  {
+    "number": 134,
+    "paintingName": "Red Trees (Paper On Canvas)",
+    "filename": "photo_134.jpg",
+    "width": 24,
+    "height": 18,
+    "price": 75,
+    "displayOrder": 9,
     "galleryName": "Paintings"
   }
 ]
